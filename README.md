@@ -23,7 +23,7 @@ PFAS-Biotransformation-ML/
 ├── .gitignore
 │
 ├── data/
-│   ├── PFAS_Biotransformation_Database.xlsx
+│   └── PFAS_Biotransformation_Database.xlsx
 │
 ├── scripts/
 │   ├── 01_RDKit_descriptor_generation.py
