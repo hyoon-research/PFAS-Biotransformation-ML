@@ -27,18 +27,20 @@ PFAS-Biotransformation-ML/
 │
 ├── notebooks/
 │   ├── 01_Dataset_distribution.ipynb
-│   ├── 02_Preprocessing.py
-│   ├── 03_Model_training.py
-│   ├── 04_SHAP_analysis.py
-│   ├── 05_Scenario_prediction.py
-│   └── 06_Figure_generation.py
+│   ├── 02_Model_evaluation.ipynb
+│   ├── 03_Model_performance_with_different_descriptors.ipynb
+│   ├── 04_SHAP_analysis.ipynb
+│   ├── 05_Observation_vs_prediction.ipynb
+│   ├── 06_Environmental_scenario_prediction.ipynb
+│   └── 07_Repeated_compound-group-CV.ipynb
 │
 ├── figures/
 │   ├── Figure1.pdf
 │   ├── Figure2.pdf
 │   ├── Figure3.pdf
 │   ├── Figure4.pdf
-│   └── Figure5.pdf
+│   ├── Figure5.pdf
+│   └── Figure6.pdf
 │
 ├── output/
 │   ├── Cross_validation_results.csv
