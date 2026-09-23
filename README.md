@@ -25,8 +25,8 @@ PFAS-Biotransformation-ML/
 ├── data/
 │   └── PFAS_Biotransformation_Database.xlsx
 │
-├── scripts/
-│   ├── 01_RDKit_descriptor_generation.py
+├── notebooks/
+│   ├── 01_Dataset_distribution.ipynb
 │   ├── 02_Preprocessing.py
 │   ├── 03_Model_training.py
 │   ├── 04_SHAP_analysis.py
