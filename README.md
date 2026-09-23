@@ -34,19 +34,10 @@ PFAS-Biotransformation-ML/
 │   ├── 06_Environmental_scenario_prediction.ipynb
 │   └── 07_Repeated_compound-group-CV.ipynb
 │
-├── figures/
-│   ├── Figure1.pdf
-│   ├── Figure2.pdf
-│   ├── Figure3.pdf
-│   ├── Figure4.pdf
-│   ├── Figure5.pdf
-│   └── Figure6.pdf
-│
-├── output/
-│   ├── Cross_validation_results.csv
-│   ├── Performance_metrics.csv
-│   ├── SHAP_values.csv
-│   └── Scenario_predictions.csv
-│
-└── notebooks/
-    └── Example_workflow.ipynb
+└──  figures/
+    ├── Figure1.pdf
+    ├── Figure2.pdf
+    ├── Figure3.pdf
+    ├── Figure4.pdf
+    ├── Figure5.pdf
+    └── Figure6.pdf
