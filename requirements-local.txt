@@ -1,0 +1,10 @@
+-r requirements.txt
+# Additional imports and local notebook execution tools.
+rdkit>=2023.9
+statsmodels>=0.14
+ipykernel>=6
+nbclient>=0.10
+nbconvert>=7
+jupyterlab>=4
+# Keep the dataframe behavior used by the original notebooks.
+pandas<3

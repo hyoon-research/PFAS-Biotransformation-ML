@@ -1,0 +1,86 @@
+[
+  {
+    "notebook": "01_Dataset_distribution.ipynb",
+    "status": "completed",
+    "started_at": "2026-09-26T00:54:30.118803+00:00",
+    "code_cells": 6,
+    "executed_notebook": "executed/01_Dataset_distribution.ipynb",
+    "elapsed_seconds": 49.59,
+    "completed_at": "2026-09-26T00:55:19.710265+00:00",
+    "executed_code_cells": 6,
+    "verified": true,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "02_Model_evaluation.ipynb",
+    "status": "completed",
+    "started_at": "2026-09-26T00:55:20.393099+00:00",
+    "code_cells": 5,
+    "executed_notebook": "executed/02_Model_evaluation.ipynb",
+    "elapsed_seconds": 71.61,
+    "completed_at": "2026-09-26T00:56:31.999716+00:00",
+    "executed_code_cells": 5,
+    "verified": true,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "03_Model_performance_with_different_descriptors.ipynb",
+    "status": "completed",
+    "started_at": "2026-09-26T00:56:32.298983+00:00",
+    "code_cells": 6,
+    "executed_notebook": "executed/03_Model_performance_with_different_descriptors.ipynb",
+    "elapsed_seconds": 204.78,
+    "completed_at": "2026-09-26T00:59:57.108430+00:00",
+    "executed_code_cells": 6,
+    "verified": true,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "04_SHAP_analysis.ipynb",
+    "status": "completed",
+    "started_at": "2026-09-26T00:59:57.647616+00:00",
+    "code_cells": 5,
+    "executed_notebook": "executed/04_SHAP_analysis.ipynb",
+    "elapsed_seconds": 44.4,
+    "completed_at": "2026-09-26T01:00:42.042876+00:00",
+    "executed_code_cells": 5,
+    "verified": true,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "05_Observation_vs_prediction.ipynb",
+    "status": "completed",
+    "started_at": "2026-09-26T01:00:42.577841+00:00",
+    "code_cells": 5,
+    "executed_notebook": "executed/05_Observation_vs_prediction.ipynb",
+    "elapsed_seconds": 12.46,
+    "completed_at": "2026-09-26T01:00:55.033301+00:00",
+    "executed_code_cells": 5,
+    "verified": true,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "06_Environmental_scenario_prediction.ipynb",
+    "status": "completed",
+    "started_at": "2026-09-26T01:00:55.547665+00:00",
+    "code_cells": 4,
+    "executed_notebook": "executed/06_Environmental_scenario_prediction.ipynb",
+    "elapsed_seconds": 20.88,
+    "completed_at": "2026-09-26T01:01:16.430698+00:00",
+    "executed_code_cells": 4,
+    "verified": true,
+    "error_outputs": 0
+  },
+  {
+    "notebook": "07_Repeated_compound_group_CV.ipynb",
+    "status": "completed",
+    "started_at": "2026-09-26T00:54:25.937331+00:00",
+    "code_cells": 5,
+    "executed_notebook": "executed/07_Repeated_compound_group_CV.ipynb",
+    "elapsed_seconds": 682.59,
+    "completed_at": "2026-09-26T01:05:48.553565+00:00",
+    "executed_code_cells": 5,
+    "verified": true,
+    "error_outputs": 0
+  }
+]

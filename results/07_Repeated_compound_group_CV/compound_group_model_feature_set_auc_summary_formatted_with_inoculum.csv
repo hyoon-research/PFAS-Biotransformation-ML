@@ -1,0 +1,10 @@
+Model,Feature_set,ROC-AUC,Mean_Valid_Folds
+Logistic Regression,RDKit-derived + PFAS-specific descriptors,0.837 ± 0.022,5.0
+Logistic Regression,RDKit-derived + PFAS-specific + environmental descriptors,0.785 ± 0.022,5.0
+Logistic Regression,RDKit-derived molecular descriptors,0.735 ± 0.026,5.0
+Random Forest,RDKit-derived + PFAS-specific descriptors,0.764 ± 0.031,5.0
+Random Forest,RDKit-derived + PFAS-specific + environmental descriptors,0.715 ± 0.031,5.0
+Random Forest,RDKit-derived molecular descriptors,0.680 ± 0.033,5.0
+XGBoost,RDKit-derived + PFAS-specific descriptors,0.744 ± 0.031,5.0
+XGBoost,RDKit-derived + PFAS-specific + environmental descriptors,0.703 ± 0.033,5.0
+XGBoost,RDKit-derived molecular descriptors,0.696 ± 0.028,5.0

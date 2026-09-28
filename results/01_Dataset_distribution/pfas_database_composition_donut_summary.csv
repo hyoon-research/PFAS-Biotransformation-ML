@@ -1,0 +1,11 @@
+variable,category,count,percent
+Charge_Category,Anionic,278,54.19103313840156
+Charge_Category,Neutral,141,27.485380116959064
+Charge_Category,Zwitterionic/cationic,94,18.323586744639375
+Redox_Broad,Aerobic,430,83.82066276803118
+Redox_Broad,Anaerobic,83,16.17933723196881
+Solid_Category,Solid-slurry,237,46.198830409356724
+Solid_Category,Low-solid,204,39.76608187134503
+Solid_Category,Moist-solid,72,14.035087719298245
+Biotransformed,Yes,431,84.01559454191033
+Biotransformed,No,82,15.984405458089668

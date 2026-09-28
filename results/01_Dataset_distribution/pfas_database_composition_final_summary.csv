@@ -1,0 +1,24 @@
+variable,category,count,percent
+PFAS_Subclass,Ft carboxylate,140,27.29044834307992
+PFAS_Subclass,Ft alcohol,87,16.95906432748538
+PFAS_Subclass,Sulfonamidoamine precursor,57,11.11111111111111
+PFAS_Subclass,Ft specialty precursor,54,10.526315789473683
+PFAS_Subclass,Ft sulfonate,48,9.35672514619883
+PFAS_Subclass,Sulfonamidoacetate precursor,39,7.602339181286549
+PFAS_Subclass,Sulfonamide precursor,28,5.458089668615984
+PFAS_Subclass,Ether PFAS,18,3.508771929824561
+PFAS_Subclass,Sulfonamidoethanol precursor,14,2.729044834307992
+PFAS_Subclass,PAP precursor,11,2.144249512670565
+PFAS_Subclass,Amidoamine/Amidoammonium,9,1.7543859649122806
+PFAS_Subclass,Cl-PFAS,5,0.9746588693957114
+PFAS_Subclass,Other,3,0.5847953216374269
+Charge_Category,Anionic,278,54.19103313840156
+Charge_Category,Neutral,141,27.485380116959064
+Charge_Category,Zwitterionic/cationic,94,18.323586744639375
+Redox_Broad,Aerobic,430,83.82066276803118
+Redox_Broad,Anaerobic,83,16.17933723196881
+Solid_Category,Solid-slurry,237,46.198830409356724
+Solid_Category,Low-solid,204,39.76608187134503
+Solid_Category,Moist-solid,72,14.035087719298245
+Biotransformed,Yes,431,84.01559454191033
+Biotransformed,No,82,15.984405458089668

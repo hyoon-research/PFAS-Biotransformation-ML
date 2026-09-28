@@ -1,0 +1,14 @@
+PFAS_Subclass,Entries,Observed Yes,Recall,Accuracy (95% CI),Balanced Accuracy
+Ft alcohol,87,87 (100.0%),1.000,1.000 (0.958-1.000),
+Sulfonamide precursor,28,28 (100.0%),1.000,1.000 (0.879-1.000),
+PAP precursor,11,11 (100.0%),1.000,1.000 (0.741-1.000),
+Cl-PFAS,5,5 (100.0%),1.000,1.000 (0.566-1.000),
+Other,3,3 (100.0%),1.000,1.000 (0.438-1.000),
+Sulfonamidoacetate precursor,39,34 (87.2%),0.971,0.974 (0.868-0.995),0.985
+Ft specialty precursor,54,40 (74.1%),0.925,0.907 (0.801-0.960),0.891
+Sulfonamidoamine precursor,57,51 (89.5%),0.922,0.895 (0.789-0.951),0.794
+Amidoamine/Amidoammonium,9,4 (44.4%),0.750,0.889 (0.565-0.980),0.875
+Ft carboxylate,140,114 (81.4%),0.868,0.864 (0.798-0.911),0.857
+Sulfonamidoethanol precursor,14,11 (78.6%),1.000,0.857 (0.601-0.960),0.667
+Ether PFAS,18,13 (72.2%),0.846,0.778 (0.548-0.910),0.723
+Ft sulfonate,48,30 (62.5%),0.700,0.771 (0.635-0.867),0.794

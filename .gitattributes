@@ -1,0 +1,3 @@
+# Keep generated artifacts collapsed by default in GitHub reviews.
+executed/** linguist-generated=true
+results/** linguist-generated=true

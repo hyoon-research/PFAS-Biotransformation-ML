@@ -1,0 +1,1540 @@
+Sample_position,Original_index,Fold,Feature_set,y_true,y_probability,y_prediction
+1,1,1,RDKit-derived molecular descriptors,1,0.9786448412698413,1
+3,3,1,RDKit-derived molecular descriptors,1,0.9786448412698413,1
+12,12,1,RDKit-derived molecular descriptors,1,0.18971121998890825,0
+15,15,1,RDKit-derived molecular descriptors,1,0.9920552995391705,1
+20,20,1,RDKit-derived molecular descriptors,0,0.023797485805921954,0
+21,21,1,RDKit-derived molecular descriptors,1,0.8661011443593885,1
+22,22,1,RDKit-derived molecular descriptors,1,0.6010429863906827,1
+23,23,1,RDKit-derived molecular descriptors,0,0.26833306187438727,0
+28,28,1,RDKit-derived molecular descriptors,1,0.8711304271908588,1
+33,33,1,RDKit-derived molecular descriptors,0,0.10547903369240591,0
+43,43,1,RDKit-derived molecular descriptors,1,0.6825288983118706,1
+50,50,1,RDKit-derived molecular descriptors,1,0.9813333499833499,1
+51,51,1,RDKit-derived molecular descriptors,1,0.9813333499833499,1
+52,52,1,RDKit-derived molecular descriptors,1,0.8661011443593885,1
+57,57,1,RDKit-derived molecular descriptors,0,0.023797485805921954,0
+63,63,1,RDKit-derived molecular descriptors,0,0.10547903369240591,0
+65,65,1,RDKit-derived molecular descriptors,0,0.26833306187438727,0
+69,69,1,RDKit-derived molecular descriptors,1,0.8873462530933118,1
+72,72,1,RDKit-derived molecular descriptors,1,0.9816911421911421,1
+73,73,1,RDKit-derived molecular descriptors,0,0.992301109416899,1
+76,76,1,RDKit-derived molecular descriptors,1,1.0,1
+77,77,1,RDKit-derived molecular descriptors,1,0.9897623665223666,1
+80,80,1,RDKit-derived molecular descriptors,1,1.0,1
+82,82,1,RDKit-derived molecular descriptors,1,1.0,1
+85,85,1,RDKit-derived molecular descriptors,1,0.7138914085914084,1
+88,88,1,RDKit-derived molecular descriptors,1,0.5613455842755891,1
+92,92,1,RDKit-derived molecular descriptors,1,0.687797815143831,1
+99,99,1,RDKit-derived molecular descriptors,1,0.26833306187438727,0
+100,100,1,RDKit-derived molecular descriptors,1,0.023797485805921954,0
+105,105,1,RDKit-derived molecular descriptors,1,1.0,1
+107,107,1,RDKit-derived molecular descriptors,1,0.6988072777941379,1
+108,108,1,RDKit-derived molecular descriptors,1,0.9580353560619251,1
+109,109,1,RDKit-derived molecular descriptors,1,1.0,1
+113,113,1,RDKit-derived molecular descriptors,1,0.9983435623541612,1
+114,114,1,RDKit-derived molecular descriptors,1,0.995557486631016,1
+122,122,1,RDKit-derived molecular descriptors,1,0.3852623767426242,0
+124,124,1,RDKit-derived molecular descriptors,0,0.25220275303300094,0
+125,125,1,RDKit-derived molecular descriptors,1,0.4008854138809245,0
+131,131,1,RDKit-derived molecular descriptors,0,0.7057558833855889,1
+133,133,1,RDKit-derived molecular descriptors,1,0.4101878623681098,0
+137,137,1,RDKit-derived molecular descriptors,1,0.9620959583513358,1
+138,138,1,RDKit-derived molecular descriptors,1,0.8873462530933118,1
+140,140,1,RDKit-derived molecular descriptors,1,0.8711304271908588,1
+143,143,1,RDKit-derived molecular descriptors,1,0.9925141025641027,1
+148,148,1,RDKit-derived molecular descriptors,1,0.9644306637806637,1
+152,152,1,RDKit-derived molecular descriptors,1,1.0,1
+153,153,1,RDKit-derived molecular descriptors,1,1.0,1
+173,173,1,RDKit-derived molecular descriptors,0,0.19227494737192827,0
+180,180,1,RDKit-derived molecular descriptors,1,1.0,1
+183,183,1,RDKit-derived molecular descriptors,1,0.6010429863906827,1
+196,196,1,RDKit-derived molecular descriptors,1,0.10221441104502814,0
+202,202,1,RDKit-derived molecular descriptors,1,0.9920552995391705,1
+207,207,1,RDKit-derived molecular descriptors,1,0.9590250626171016,1
+213,213,1,RDKit-derived molecular descriptors,1,0.8851745441357168,1
+217,217,1,RDKit-derived molecular descriptors,1,0.9394766366216485,1
+233,233,1,RDKit-derived molecular descriptors,1,0.26833306187438727,0
+235,235,1,RDKit-derived molecular descriptors,1,1.0,1
+241,241,1,RDKit-derived molecular descriptors,0,0.26833306187438727,0
+247,247,1,RDKit-derived molecular descriptors,1,0.09289451058774992,0
+248,248,1,RDKit-derived molecular descriptors,1,0.6979902610431413,1
+249,249,1,RDKit-derived molecular descriptors,1,0.8891596886446883,1
+255,255,1,RDKit-derived molecular descriptors,1,0.8520949701165007,1
+269,269,1,RDKit-derived molecular descriptors,1,1.0,1
+278,278,1,RDKit-derived molecular descriptors,0,0.2043235258394114,0
+289,289,1,RDKit-derived molecular descriptors,0,0.2043235258394114,0
+296,296,1,RDKit-derived molecular descriptors,1,0.9941655011655012,1
+297,297,1,RDKit-derived molecular descriptors,1,1.0,1
+332,332,1,RDKit-derived molecular descriptors,1,0.2043235258394114,0
+334,334,1,RDKit-derived molecular descriptors,1,0.5268598480132054,1
+335,335,1,RDKit-derived molecular descriptors,1,0.5268598480132054,1
+339,339,1,RDKit-derived molecular descriptors,1,0.49213809059018004,0
+340,340,1,RDKit-derived molecular descriptors,1,0.6735648055745422,1
+341,341,1,RDKit-derived molecular descriptors,1,0.6735648055745422,1
+348,348,1,RDKit-derived molecular descriptors,1,0.6015742433779382,1
+353,353,1,RDKit-derived molecular descriptors,1,0.9275998079586716,1
+359,359,1,RDKit-derived molecular descriptors,1,0.750625881514852,1
+370,370,1,RDKit-derived molecular descriptors,1,0.9284926916221031,1
+371,371,1,RDKit-derived molecular descriptors,1,0.8711304271908588,1
+372,372,1,RDKit-derived molecular descriptors,1,0.8498972394138228,1
+376,376,1,RDKit-derived molecular descriptors,1,0.7687017529884156,1
+382,382,1,RDKit-derived molecular descriptors,0,0.20138515442799637,0
+396,396,1,RDKit-derived molecular descriptors,1,1.0,1
+399,399,1,RDKit-derived molecular descriptors,1,0.2043235258394114,0
+401,401,1,RDKit-derived molecular descriptors,1,1.0,1
+403,403,1,RDKit-derived molecular descriptors,1,0.9983435623541612,1
+405,405,1,RDKit-derived molecular descriptors,1,1.0,1
+429,429,1,RDKit-derived molecular descriptors,1,0.26833306187438727,0
+435,435,1,RDKit-derived molecular descriptors,1,0.2043235258394114,0
+436,436,1,RDKit-derived molecular descriptors,1,0.26833306187438727,0
+438,438,1,RDKit-derived molecular descriptors,1,0.26833306187438727,0
+439,439,1,RDKit-derived molecular descriptors,1,0.26833306187438727,0
+441,441,1,RDKit-derived molecular descriptors,1,0.26833306187438727,0
+447,447,1,RDKit-derived molecular descriptors,1,0.9976,1
+451,451,1,RDKit-derived molecular descriptors,1,1.0,1
+463,463,1,RDKit-derived molecular descriptors,1,1.0,1
+465,465,1,RDKit-derived molecular descriptors,1,0.26833306187438727,0
+477,477,1,RDKit-derived molecular descriptors,1,0.9620959583513358,1
+478,478,1,RDKit-derived molecular descriptors,1,0.8711304271908588,1
+482,482,1,RDKit-derived molecular descriptors,1,0.9983435623541612,1
+503,503,1,RDKit-derived molecular descriptors,1,1.0,1
+505,505,1,RDKit-derived molecular descriptors,1,1.0,1
+511,511,1,RDKit-derived molecular descriptors,0,0.2043235258394114,0
+512,512,1,RDKit-derived molecular descriptors,0,0.2043235258394114,0
+6,6,2,RDKit-derived molecular descriptors,1,0.9953048433048433,1
+7,7,2,RDKit-derived molecular descriptors,1,0.178393144660104,0
+8,8,2,RDKit-derived molecular descriptors,1,0.969816218870735,1
+9,9,2,RDKit-derived molecular descriptors,0,0.7779115791425744,1
+17,17,2,RDKit-derived molecular descriptors,1,0.5955627001422995,1
+29,29,2,RDKit-derived molecular descriptors,1,0.9807420066122754,1
+32,32,2,RDKit-derived molecular descriptors,1,0.748863954251856,1
+38,38,2,RDKit-derived molecular descriptors,1,0.5955627001422995,1
+41,41,2,RDKit-derived molecular descriptors,1,0.969816218870735,1
+49,49,2,RDKit-derived molecular descriptors,1,0.9928766666666665,1
+53,53,2,RDKit-derived molecular descriptors,1,0.862109406028595,1
+58,58,2,RDKit-derived molecular descriptors,0,0.023926572687718188,0
+81,81,2,RDKit-derived molecular descriptors,1,1.0,1
+86,86,2,RDKit-derived molecular descriptors,1,0.6162189082503323,1
+95,95,2,RDKit-derived molecular descriptors,1,0.46376473925834144,0
+102,102,2,RDKit-derived molecular descriptors,1,0.5232693659929671,1
+103,103,2,RDKit-derived molecular descriptors,1,0.9953048433048433,1
+106,106,2,RDKit-derived molecular descriptors,1,0.178393144660104,0
+110,110,2,RDKit-derived molecular descriptors,1,0.9935675757575758,1
+111,111,2,RDKit-derived molecular descriptors,0,0.18608817895864224,0
+116,116,2,RDKit-derived molecular descriptors,1,1.0,1
+135,135,2,RDKit-derived molecular descriptors,1,0.46376473925834144,0
+144,144,2,RDKit-derived molecular descriptors,1,0.46376473925834144,0
+156,156,2,RDKit-derived molecular descriptors,1,0.9927966951566951,1
+157,157,2,RDKit-derived molecular descriptors,1,0.9927966951566951,1
+160,160,2,RDKit-derived molecular descriptors,1,0.9940307692307693,1
+161,161,2,RDKit-derived molecular descriptors,1,0.9940307692307693,1
+162,162,2,RDKit-derived molecular descriptors,1,0.7953156257992674,1
+165,165,2,RDKit-derived molecular descriptors,1,0.7953156257992674,1
+169,169,2,RDKit-derived molecular descriptors,1,0.9935675757575758,1
+175,175,2,RDKit-derived molecular descriptors,1,0.7917795815295813,1
+185,185,2,RDKit-derived molecular descriptors,1,0.9953048433048433,1
+186,186,2,RDKit-derived molecular descriptors,1,0.9892746130447656,1
+197,197,2,RDKit-derived molecular descriptors,1,0.0032149697829266808,0
+203,203,2,RDKit-derived molecular descriptors,1,0.9824652680928802,1
+210,210,2,RDKit-derived molecular descriptors,1,0.9517858415250791,1
+211,211,2,RDKit-derived molecular descriptors,1,0.90775527848979,1
+214,214,2,RDKit-derived molecular descriptors,0,0.46376473925834144,0
+216,216,2,RDKit-derived molecular descriptors,1,0.9779435425685427,1
+219,219,2,RDKit-derived molecular descriptors,0,0.29795165850487054,0
+221,221,2,RDKit-derived molecular descriptors,1,0.5232693659929671,1
+228,228,2,RDKit-derived molecular descriptors,1,0.9940307692307693,1
+230,230,2,RDKit-derived molecular descriptors,1,0.18608817895864224,0
+232,232,2,RDKit-derived molecular descriptors,1,0.5955627001422995,1
+234,234,2,RDKit-derived molecular descriptors,1,0.9953048433048433,1
+237,237,2,RDKit-derived molecular descriptors,1,0.5232693659929671,1
+238,238,2,RDKit-derived molecular descriptors,1,0.178393144660104,0
+239,239,2,RDKit-derived molecular descriptors,1,0.29795165850487054,0
+240,240,2,RDKit-derived molecular descriptors,0,0.29795165850487054,0
+245,245,2,RDKit-derived molecular descriptors,1,0.19481981562118747,0
+250,250,2,RDKit-derived molecular descriptors,1,0.09353928562398993,0
+251,251,2,RDKit-derived molecular descriptors,1,0.6501936591771244,1
+262,262,2,RDKit-derived molecular descriptors,0,0.178393144660104,0
+264,264,2,RDKit-derived molecular descriptors,1,0.29795165850487054,0
+265,265,2,RDKit-derived molecular descriptors,1,0.9935675757575758,1
+282,282,2,RDKit-derived molecular descriptors,0,0.178393144660104,0
+283,283,2,RDKit-derived molecular descriptors,0,0.178393144660104,0
+285,285,2,RDKit-derived molecular descriptors,0,0.178393144660104,0
+295,295,2,RDKit-derived molecular descriptors,1,0.7953156257992674,1
+302,302,2,RDKit-derived molecular descriptors,1,0.7953156257992674,1
+308,308,2,RDKit-derived molecular descriptors,1,0.5955627001422995,1
+315,315,2,RDKit-derived molecular descriptors,1,0.9078466308736799,1
+316,316,2,RDKit-derived molecular descriptors,1,0.7475337586847476,1
+320,320,2,RDKit-derived molecular descriptors,1,0.8249224718561657,1
+321,321,2,RDKit-derived molecular descriptors,1,0.29795165850487054,0
+325,325,2,RDKit-derived molecular descriptors,1,0.5232693659929671,1
+327,327,2,RDKit-derived molecular descriptors,1,0.178393144660104,0
+330,330,2,RDKit-derived molecular descriptors,1,0.5232693659929671,1
+338,338,2,RDKit-derived molecular descriptors,1,0.8629131285381283,1
+342,342,2,RDKit-derived molecular descriptors,1,0.6128471184599674,1
+343,343,2,RDKit-derived molecular descriptors,1,0.6569018940241197,1
+347,347,2,RDKit-derived molecular descriptors,1,0.8245667347485126,1
+362,362,2,RDKit-derived molecular descriptors,1,0.9355425422367242,1
+366,366,2,RDKit-derived molecular descriptors,1,0.5828687491373512,1
+367,367,2,RDKit-derived molecular descriptors,1,0.7475337586847476,1
+381,381,2,RDKit-derived molecular descriptors,1,0.8939999766573296,1
+383,383,2,RDKit-derived molecular descriptors,0,0.06901261736020908,0
+385,385,2,RDKit-derived molecular descriptors,0,0.4931787525340158,0
+386,386,2,RDKit-derived molecular descriptors,0,0.5951226393426051,1
+389,389,2,RDKit-derived molecular descriptors,0,0.45668089975899573,0
+393,393,2,RDKit-derived molecular descriptors,1,0.5232693659929671,1
+397,397,2,RDKit-derived molecular descriptors,1,0.5232693659929671,1
+398,398,2,RDKit-derived molecular descriptors,1,0.9953048433048433,1
+404,404,2,RDKit-derived molecular descriptors,1,0.178393144660104,0
+411,411,2,RDKit-derived molecular descriptors,0,0.29795165850487054,0
+428,428,2,RDKit-derived molecular descriptors,1,0.29795165850487054,0
+434,434,2,RDKit-derived molecular descriptors,1,0.9269524329782525,1
+445,445,2,RDKit-derived molecular descriptors,1,0.9994285714285714,1
+453,453,2,RDKit-derived molecular descriptors,1,1.0,1
+455,455,2,RDKit-derived molecular descriptors,1,1.0,1
+458,458,2,RDKit-derived molecular descriptors,1,1.0,1
+470,470,2,RDKit-derived molecular descriptors,0,0.0396265619207611,0
+472,472,2,RDKit-derived molecular descriptors,0,0.0396265619207611,0
+476,476,2,RDKit-derived molecular descriptors,1,0.46376473925834144,0
+484,484,2,RDKit-derived molecular descriptors,1,1.0,1
+492,492,2,RDKit-derived molecular descriptors,1,0.9953048433048433,1
+493,493,2,RDKit-derived molecular descriptors,1,0.9892746130447656,1
+494,494,2,RDKit-derived molecular descriptors,1,1.0,1
+496,496,2,RDKit-derived molecular descriptors,1,1.0,1
+498,498,2,RDKit-derived molecular descriptors,1,1.0,1
+501,501,2,RDKit-derived molecular descriptors,1,1.0,1
+506,506,2,RDKit-derived molecular descriptors,1,1.0,1
+509,509,2,RDKit-derived molecular descriptors,1,0.178393144660104,0
+10,10,3,RDKit-derived molecular descriptors,1,0.606034771014336,1
+13,13,3,RDKit-derived molecular descriptors,1,0.5746136856521532,1
+19,19,3,RDKit-derived molecular descriptors,0,0.041385773528266126,0
+26,26,3,RDKit-derived molecular descriptors,1,0.9728078810078812,1
+27,27,3,RDKit-derived molecular descriptors,1,0.9912046319272125,1
+31,31,3,RDKit-derived molecular descriptors,1,0.21368530566489286,0
+36,36,3,RDKit-derived molecular descriptors,1,0.9992000000000001,1
+44,44,3,RDKit-derived molecular descriptors,1,0.5746136856521532,1
+56,56,3,RDKit-derived molecular descriptors,0,0.041385773528266126,0
+59,59,3,RDKit-derived molecular descriptors,0,0.039843026942098125,0
+62,62,3,RDKit-derived molecular descriptors,0,0.07471200275966947,0
+68,68,3,RDKit-derived molecular descriptors,0,0.31046487306262316,0
+74,74,3,RDKit-derived molecular descriptors,1,0.858001313131313,1
+75,75,3,RDKit-derived molecular descriptors,1,0.4894756410256412,0
+91,91,3,RDKit-derived molecular descriptors,1,0.8358358662837297,1
+93,93,3,RDKit-derived molecular descriptors,1,0.9017904718088932,1
+112,112,3,RDKit-derived molecular descriptors,1,0.21368530566489286,0
+117,117,3,RDKit-derived molecular descriptors,1,0.7329923184399026,1
+119,119,3,RDKit-derived molecular descriptors,1,0.9974959139784946,1
+123,123,3,RDKit-derived molecular descriptors,0,0.5726591293332981,1
+126,126,3,RDKit-derived molecular descriptors,1,0.5806252187993878,1
+130,130,3,RDKit-derived molecular descriptors,0,0.6486094456836138,1
+141,141,3,RDKit-derived molecular descriptors,1,0.9668032564107091,1
+142,142,3,RDKit-derived molecular descriptors,1,0.9958732220160792,1
+145,145,3,RDKit-derived molecular descriptors,0,0.6014153911705771,1
+150,150,3,RDKit-derived molecular descriptors,1,1.0,1
+151,151,3,RDKit-derived molecular descriptors,1,1.0,1
+154,154,3,RDKit-derived molecular descriptors,1,0.9818494822255177,1
+158,158,3,RDKit-derived molecular descriptors,1,0.9940463901689709,1
+174,174,3,RDKit-derived molecular descriptors,1,0.6893175657675648,1
+176,176,3,RDKit-derived molecular descriptors,1,0.6804686289200989,1
+177,177,3,RDKit-derived molecular descriptors,1,0.6804686289200989,1
+181,181,3,RDKit-derived molecular descriptors,1,1.0,1
+182,182,3,RDKit-derived molecular descriptors,1,0.7329923184399026,1
+187,187,3,RDKit-derived molecular descriptors,1,0.9940809523809523,1
+190,190,3,RDKit-derived molecular descriptors,1,0.16723697582912017,0
+193,193,3,RDKit-derived molecular descriptors,1,0.8985045340747192,1
+195,195,3,RDKit-derived molecular descriptors,1,0.5289011117966999,1
+199,199,3,RDKit-derived molecular descriptors,1,0.9958732220160792,1
+200,200,3,RDKit-derived molecular descriptors,1,0.9676072612883672,1
+201,201,3,RDKit-derived molecular descriptors,1,0.5746136856521532,1
+206,206,3,RDKit-derived molecular descriptors,0,0.1918285452727883,0
+212,212,3,RDKit-derived molecular descriptors,1,0.9475062397583582,1
+215,215,3,RDKit-derived molecular descriptors,1,0.9386881685645271,1
+226,226,3,RDKit-derived molecular descriptors,1,1.0,1
+231,231,3,RDKit-derived molecular descriptors,1,0.9693182798099759,1
+243,243,3,RDKit-derived molecular descriptors,0,0.9464050370776179,1
+253,253,3,RDKit-derived molecular descriptors,1,0.7776718828692241,1
+254,254,3,RDKit-derived molecular descriptors,1,0.8370185479553128,1
+256,256,3,RDKit-derived molecular descriptors,1,0.16723697582912017,0
+268,268,3,RDKit-derived molecular descriptors,1,0.9974959139784946,1
+271,271,3,RDKit-derived molecular descriptors,1,0.16723697582912017,0
+272,272,3,RDKit-derived molecular descriptors,1,0.16723697582912017,0
+279,279,3,RDKit-derived molecular descriptors,0,0.16723697582912017,0
+287,287,3,RDKit-derived molecular descriptors,0,0.16723697582912017,0
+290,290,3,RDKit-derived molecular descriptors,1,1.0,1
+291,291,3,RDKit-derived molecular descriptors,1,0.949811956739005,1
+293,293,3,RDKit-derived molecular descriptors,1,0.9940463901689709,1
+299,299,3,RDKit-derived molecular descriptors,1,0.9818494822255177,1
+303,303,3,RDKit-derived molecular descriptors,1,1.0,1
+313,313,3,RDKit-derived molecular descriptors,1,0.7814051365221443,1
+317,317,3,RDKit-derived molecular descriptors,1,0.9693182798099759,1
+318,318,3,RDKit-derived molecular descriptors,1,0.8862081031358523,1
+319,319,3,RDKit-derived molecular descriptors,1,0.7776718828692241,1
+322,322,3,RDKit-derived molecular descriptors,1,1.0,1
+336,336,3,RDKit-derived molecular descriptors,1,0.5886243671097938,1
+337,337,3,RDKit-derived molecular descriptors,1,0.9226332838308644,1
+346,346,3,RDKit-derived molecular descriptors,1,0.8881773115773118,1
+349,349,3,RDKit-derived molecular descriptors,1,0.5746136856521532,1
+352,352,3,RDKit-derived molecular descriptors,1,0.8862081031358523,1
+355,355,3,RDKit-derived molecular descriptors,1,0.7215607097934607,1
+357,357,3,RDKit-derived molecular descriptors,1,0.9335443977117291,1
+360,360,3,RDKit-derived molecular descriptors,1,0.9171077553165791,1
+363,363,3,RDKit-derived molecular descriptors,1,0.854454198720057,1
+365,365,3,RDKit-derived molecular descriptors,1,0.8905591746071722,1
+369,369,3,RDKit-derived molecular descriptors,1,0.8822412123070789,1
+374,374,3,RDKit-derived molecular descriptors,1,0.8872251476001476,1
+378,378,3,RDKit-derived molecular descriptors,1,0.8870458224583343,1
+384,384,3,RDKit-derived molecular descriptors,0,0.06840679690955558,0
+387,387,3,RDKit-derived molecular descriptors,0,0.7798096102872186,1
+388,388,3,RDKit-derived molecular descriptors,0,0.6102133878930821,1
+390,390,3,RDKit-derived molecular descriptors,0,0.44258460780561165,0
+395,395,3,RDKit-derived molecular descriptors,0,0.7329923184399026,1
+408,408,3,RDKit-derived molecular descriptors,1,0.9940463901689709,1
+416,416,3,RDKit-derived molecular descriptors,1,0.9475062397583582,1
+417,417,3,RDKit-derived molecular descriptors,1,0.16723697582912017,0
+418,418,3,RDKit-derived molecular descriptors,1,0.1918285452727883,0
+421,421,3,RDKit-derived molecular descriptors,1,0.21368530566489286,0
+427,427,3,RDKit-derived molecular descriptors,1,0.9752568431568431,1
+430,430,3,RDKit-derived molecular descriptors,1,0.21368530566489286,0
+431,431,3,RDKit-derived molecular descriptors,1,1.0,1
+440,440,3,RDKit-derived molecular descriptors,1,0.21368530566489286,0
+450,450,3,RDKit-derived molecular descriptors,1,1.0,1
+462,462,3,RDKit-derived molecular descriptors,1,1.0,1
+466,466,3,RDKit-derived molecular descriptors,1,0.21368530566489286,0
+467,467,3,RDKit-derived molecular descriptors,1,0.21368530566489286,0
+469,469,3,RDKit-derived molecular descriptors,1,0.21368530566489286,0
+480,480,3,RDKit-derived molecular descriptors,1,1.0,1
+481,481,3,RDKit-derived molecular descriptors,1,0.7329923184399026,1
+486,486,3,RDKit-derived molecular descriptors,1,0.9974959139784946,1
+490,490,3,RDKit-derived molecular descriptors,1,1.0,1
+500,500,3,RDKit-derived molecular descriptors,1,1.0,1
+504,504,3,RDKit-derived molecular descriptors,1,1.0,1
+2,2,4,RDKit-derived molecular descriptors,1,0.7224693418280816,1
+5,5,4,RDKit-derived molecular descriptors,1,0.38298457863373003,0
+14,14,4,RDKit-derived molecular descriptors,1,0.963754772927451,1
+18,18,4,RDKit-derived molecular descriptors,1,0.024952980780668453,0
+24,24,4,RDKit-derived molecular descriptors,1,0.9462985930735931,1
+25,25,4,RDKit-derived molecular descriptors,1,0.3119363159556893,0
+37,37,4,RDKit-derived molecular descriptors,1,0.9825416518264345,1
+39,39,4,RDKit-derived molecular descriptors,1,0.40645454238981965,0
+46,46,4,RDKit-derived molecular descriptors,1,0.40645454238981965,0
+48,48,4,RDKit-derived molecular descriptors,1,0.40645454238981965,0
+54,54,4,RDKit-derived molecular descriptors,1,0.8862845970092207,1
+55,55,4,RDKit-derived molecular descriptors,0,0.024952980780668453,0
+61,61,4,RDKit-derived molecular descriptors,0,0.05818917248833439,0
+64,64,4,RDKit-derived molecular descriptors,0,0.38298457863373003,0
+66,66,4,RDKit-derived molecular descriptors,0,0.38298457863373003,0
+70,70,4,RDKit-derived molecular descriptors,1,0.3119363159556893,0
+79,79,4,RDKit-derived molecular descriptors,1,0.9279592010842009,1
+83,83,4,RDKit-derived molecular descriptors,1,0.9997142857142858,1
+84,84,4,RDKit-derived molecular descriptors,1,0.7075007714507713,1
+98,98,4,RDKit-derived molecular descriptors,1,0.9413213640303526,1
+101,101,4,RDKit-derived molecular descriptors,1,1.0,1
+121,121,4,RDKit-derived molecular descriptors,1,0.8271647547410707,1
+127,127,4,RDKit-derived molecular descriptors,1,0.6013771541324173,1
+129,129,4,RDKit-derived molecular descriptors,0,0.5150474116526744,1
+132,132,4,RDKit-derived molecular descriptors,1,0.42856875738344663,0
+139,139,4,RDKit-derived molecular descriptors,1,0.8808392863841137,1
+147,147,4,RDKit-derived molecular descriptors,1,0.9717079365079365,1
+149,149,4,RDKit-derived molecular descriptors,1,0.9268209623709625,1
+164,164,4,RDKit-derived molecular descriptors,1,0.9174253923380691,1
+167,167,4,RDKit-derived molecular descriptors,1,0.9938291919191918,1
+179,179,4,RDKit-derived molecular descriptors,1,0.8365713366657335,1
+188,188,4,RDKit-derived molecular descriptors,1,0.9982000000000001,1
+191,191,4,RDKit-derived molecular descriptors,1,0.23301361015397273,0
+192,192,4,RDKit-derived molecular descriptors,1,0.9077034116810145,1
+194,194,4,RDKit-derived molecular descriptors,1,0.9121423355239995,1
+208,208,4,RDKit-derived molecular descriptors,1,0.5983881845145027,1
+209,209,4,RDKit-derived molecular descriptors,1,0.9037041843860899,1
+224,224,4,RDKit-derived molecular descriptors,0,0.23301361015397273,0
+229,229,4,RDKit-derived molecular descriptors,1,0.9938291919191918,1
+242,242,4,RDKit-derived molecular descriptors,1,0.3083184705240139,0
+244,244,4,RDKit-derived molecular descriptors,1,0.3119363159556893,0
+246,246,4,RDKit-derived molecular descriptors,1,0.974083941706764,1
+257,257,4,RDKit-derived molecular descriptors,1,0.7967298260393497,1
+259,259,4,RDKit-derived molecular descriptors,1,0.9998571428571429,1
+261,261,4,RDKit-derived molecular descriptors,1,0.9077034116810145,1
+274,274,4,RDKit-derived molecular descriptors,1,0.7996414420567389,1
+275,275,4,RDKit-derived molecular descriptors,1,0.7996414420567389,1
+276,276,4,RDKit-derived molecular descriptors,1,0.7996414420567389,1
+277,277,4,RDKit-derived molecular descriptors,0,0.23301361015397273,0
+280,280,4,RDKit-derived molecular descriptors,0,0.23301361015397273,0
+286,286,4,RDKit-derived molecular descriptors,0,0.23301361015397273,0
+294,294,4,RDKit-derived molecular descriptors,1,0.08735665106457939,0
+298,298,4,RDKit-derived molecular descriptors,1,0.9938291919191918,1
+301,301,4,RDKit-derived molecular descriptors,1,0.08735665106457939,0
+306,306,4,RDKit-derived molecular descriptors,1,0.08735665106457939,0
+307,307,4,RDKit-derived molecular descriptors,1,0.9174253923380691,1
+310,310,4,RDKit-derived molecular descriptors,1,0.974083941706764,1
+312,312,4,RDKit-derived molecular descriptors,1,0.9319065210923978,1
+314,314,4,RDKit-derived molecular descriptors,1,0.9254255203473573,1
+324,324,4,RDKit-derived molecular descriptors,1,0.9795975010766952,1
+328,328,4,RDKit-derived molecular descriptors,0,0.38298457863373003,0
+329,329,4,RDKit-derived molecular descriptors,1,1.0,1
+331,331,4,RDKit-derived molecular descriptors,1,0.9998571428571429,1
+345,345,4,RDKit-derived molecular descriptors,1,0.7632602629326285,1
+350,350,4,RDKit-derived molecular descriptors,1,0.648970533814184,1
+354,354,4,RDKit-derived molecular descriptors,1,0.974083941706764,1
+356,356,4,RDKit-derived molecular descriptors,1,0.9705503698198819,1
+368,368,4,RDKit-derived molecular descriptors,1,0.8800537938606017,1
+373,373,4,RDKit-derived molecular descriptors,1,0.8758782233882443,1
+379,379,4,RDKit-derived molecular descriptors,1,0.963754772927451,1
+380,380,4,RDKit-derived molecular descriptors,1,0.9485539682539682,1
+394,394,4,RDKit-derived molecular descriptors,0,0.7209706707255675,1
+400,400,4,RDKit-derived molecular descriptors,1,0.9982000000000001,1
+402,402,4,RDKit-derived molecular descriptors,1,0.7209706707255675,1
+409,409,4,RDKit-derived molecular descriptors,1,0.08735665106457939,0
+412,412,4,RDKit-derived molecular descriptors,0,0.38298457863373003,0
+413,413,4,RDKit-derived molecular descriptors,0,0.38298457863373003,0
+415,415,4,RDKit-derived molecular descriptors,1,0.7985812170075623,1
+419,419,4,RDKit-derived molecular descriptors,1,0.8916585576007862,1
+424,424,4,RDKit-derived molecular descriptors,1,0.9997142857142858,1
+426,426,4,RDKit-derived molecular descriptors,1,0.993191038912778,1
+432,432,4,RDKit-derived molecular descriptors,1,0.7209706707255675,1
+433,433,4,RDKit-derived molecular descriptors,1,0.9998571428571429,1
+443,443,4,RDKit-derived molecular descriptors,1,0.9992000000000001,1
+446,446,4,RDKit-derived molecular descriptors,1,0.9992000000000001,1
+449,449,4,RDKit-derived molecular descriptors,1,0.9992000000000001,1
+452,452,4,RDKit-derived molecular descriptors,1,1.0,1
+454,454,4,RDKit-derived molecular descriptors,1,1.0,1
+456,456,4,RDKit-derived molecular descriptors,1,1.0,1
+459,459,4,RDKit-derived molecular descriptors,1,0.9997142857142858,1
+461,461,4,RDKit-derived molecular descriptors,1,0.9997142857142858,1
+474,474,4,RDKit-derived molecular descriptors,0,0.024952980780668453,0
+475,475,4,RDKit-derived molecular descriptors,0,0.024952980780668453,0
+479,479,4,RDKit-derived molecular descriptors,1,0.9705503698198819,1
+483,483,4,RDKit-derived molecular descriptors,1,0.9795975010766952,1
+485,485,4,RDKit-derived molecular descriptors,1,0.7209706707255675,1
+488,488,4,RDKit-derived molecular descriptors,1,0.9982000000000001,1
+489,489,4,RDKit-derived molecular descriptors,1,0.23301361015397273,0
+491,491,4,RDKit-derived molecular descriptors,1,0.7209706707255675,1
+499,499,4,RDKit-derived molecular descriptors,1,0.9997142857142858,1
+507,507,4,RDKit-derived molecular descriptors,1,1.0,1
+510,510,4,RDKit-derived molecular descriptors,0,0.23301361015397273,0
+0,0,5,RDKit-derived molecular descriptors,1,0.9672094206559723,1
+4,4,5,RDKit-derived molecular descriptors,1,0.6608622913609972,1
+11,11,5,RDKit-derived molecular descriptors,1,0.9672094206559723,1
+16,16,5,RDKit-derived molecular descriptors,0,0.9954404171097718,1
+30,30,5,RDKit-derived molecular descriptors,0,0.7931340797978783,1
+34,34,5,RDKit-derived molecular descriptors,0,0.09455914085914088,0
+35,35,5,RDKit-derived molecular descriptors,1,0.9358915611518143,1
+40,40,5,RDKit-derived molecular descriptors,1,0.9672094206559723,1
+42,42,5,RDKit-derived molecular descriptors,1,0.9672094206559723,1
+45,45,5,RDKit-derived molecular descriptors,1,0.9954404171097718,1
+47,47,5,RDKit-derived molecular descriptors,1,0.4688691445914405,0
+60,60,5,RDKit-derived molecular descriptors,0,0.09455914085914088,0
+67,67,5,RDKit-derived molecular descriptors,0,0.6355456514079537,1
+71,71,5,RDKit-derived molecular descriptors,1,0.9517090373607638,1
+78,78,5,RDKit-derived molecular descriptors,1,0.9790161846925004,1
+87,87,5,RDKit-derived molecular descriptors,1,0.9311726259253492,1
+89,89,5,RDKit-derived molecular descriptors,1,0.850308576485434,1
+90,90,5,RDKit-derived molecular descriptors,1,0.7647458414744596,1
+94,94,5,RDKit-derived molecular descriptors,1,1.0,1
+96,96,5,RDKit-derived molecular descriptors,1,0.9465067212789755,1
+97,97,5,RDKit-derived molecular descriptors,1,0.9264969246545148,1
+104,104,5,RDKit-derived molecular descriptors,1,0.9929166666666668,1
+115,115,5,RDKit-derived molecular descriptors,1,0.16869963363150509,0
+118,118,5,RDKit-derived molecular descriptors,1,0.16869963363150509,0
+120,120,5,RDKit-derived molecular descriptors,1,0.8596952294319526,1
+128,128,5,RDKit-derived molecular descriptors,1,0.11051620601620608,0
+134,134,5,RDKit-derived molecular descriptors,1,0.39624110997443734,0
+136,136,5,RDKit-derived molecular descriptors,1,0.9465067212789755,1
+146,146,5,RDKit-derived molecular descriptors,1,0.9798541125541127,1
+155,155,5,RDKit-derived molecular descriptors,1,0.95886491368303,1
+159,159,5,RDKit-derived molecular descriptors,1,0.9790161846925004,1
+163,163,5,RDKit-derived molecular descriptors,1,0.9511861380676352,1
+166,166,5,RDKit-derived molecular descriptors,1,0.995793976920912,1
+168,168,5,RDKit-derived molecular descriptors,1,0.995793976920912,1
+170,170,5,RDKit-derived molecular descriptors,0,0.26315263947504836,0
+171,171,5,RDKit-derived molecular descriptors,0,0.26315263947504836,0
+172,172,5,RDKit-derived molecular descriptors,0,0.26315263947504836,0
+178,178,5,RDKit-derived molecular descriptors,1,0.7647458414744596,1
+184,184,5,RDKit-derived molecular descriptors,1,0.9996571428571428,1
+189,189,5,RDKit-derived molecular descriptors,1,0.9984153846153846,1
+198,198,5,RDKit-derived molecular descriptors,1,0.9665868794326241,1
+204,204,5,RDKit-derived molecular descriptors,1,0.9773021367521367,1
+205,205,5,RDKit-derived molecular descriptors,1,0.16869963363150509,0
+218,218,5,RDKit-derived molecular descriptors,1,0.2667380734106481,0
+220,220,5,RDKit-derived molecular descriptors,1,1.0,1
+222,222,5,RDKit-derived molecular descriptors,1,0.9996571428571428,1
+223,223,5,RDKit-derived molecular descriptors,1,0.9984153846153846,1
+225,225,5,RDKit-derived molecular descriptors,1,0.9866492088700046,1
+227,227,5,RDKit-derived molecular descriptors,1,0.95886491368303,1
+236,236,5,RDKit-derived molecular descriptors,1,1.0,1
+252,252,5,RDKit-derived molecular descriptors,1,0.9954404171097718,1
+258,258,5,RDKit-derived molecular descriptors,1,0.2667380734106481,0
+260,260,5,RDKit-derived molecular descriptors,1,0.6126334205406552,1
+263,263,5,RDKit-derived molecular descriptors,1,1.0,1
+266,266,5,RDKit-derived molecular descriptors,1,0.9790161846925004,1
+267,267,5,RDKit-derived molecular descriptors,1,0.26315263947504836,0
+270,270,5,RDKit-derived molecular descriptors,1,0.16869963363150509,0
+273,273,5,RDKit-derived molecular descriptors,1,0.16869963363150509,0
+281,281,5,RDKit-derived molecular descriptors,0,0.16869963363150509,0
+284,284,5,RDKit-derived molecular descriptors,0,0.16869963363150509,0
+288,288,5,RDKit-derived molecular descriptors,0,0.16869963363150509,0
+292,292,5,RDKit-derived molecular descriptors,1,0.95886491368303,1
+300,300,5,RDKit-derived molecular descriptors,1,0.9790161846925004,1
+304,304,5,RDKit-derived molecular descriptors,1,0.95886491368303,1
+305,305,5,RDKit-derived molecular descriptors,1,0.9790161846925004,1
+309,309,5,RDKit-derived molecular descriptors,1,0.849689556858912,1
+311,311,5,RDKit-derived molecular descriptors,1,0.9110191189622816,1
+323,323,5,RDKit-derived molecular descriptors,1,0.9984153846153846,1
+326,326,5,RDKit-derived molecular descriptors,1,0.9996571428571428,1
+333,333,5,RDKit-derived molecular descriptors,1,0.7500267332154587,1
+344,344,5,RDKit-derived molecular descriptors,1,0.849689556858912,1
+351,351,5,RDKit-derived molecular descriptors,1,0.4688691445914405,0
+358,358,5,RDKit-derived molecular descriptors,1,0.7904932766935469,1
+361,361,5,RDKit-derived molecular descriptors,1,0.833707625707626,1
+364,364,5,RDKit-derived molecular descriptors,1,0.9210344900601661,1
+375,375,5,RDKit-derived molecular descriptors,1,0.9259836219336217,1
+377,377,5,RDKit-derived molecular descriptors,1,0.9296223830183872,1
+391,391,5,RDKit-derived molecular descriptors,0,0.508076682337323,1
+392,392,5,RDKit-derived molecular descriptors,1,0.9497615606615607,1
+406,406,5,RDKit-derived molecular descriptors,1,1.0,1
+407,407,5,RDKit-derived molecular descriptors,1,0.95886491368303,1
+410,410,5,RDKit-derived molecular descriptors,0,0.2667380734106481,0
+414,414,5,RDKit-derived molecular descriptors,1,0.7702110424401466,1
+420,420,5,RDKit-derived molecular descriptors,1,0.8783488567229778,1
+422,422,5,RDKit-derived molecular descriptors,1,0.2667380734106481,0
+423,423,5,RDKit-derived molecular descriptors,1,0.6126334205406552,1
+425,425,5,RDKit-derived molecular descriptors,1,0.95886491368303,1
+437,437,5,RDKit-derived molecular descriptors,1,0.2667380734106481,0
+442,442,5,RDKit-derived molecular descriptors,0,0.2667380734106481,0
+444,444,5,RDKit-derived molecular descriptors,1,0.9986153846153847,1
+448,448,5,RDKit-derived molecular descriptors,1,0.9986153846153847,1
+457,457,5,RDKit-derived molecular descriptors,1,1.0,1
+460,460,5,RDKit-derived molecular descriptors,1,1.0,1
+464,464,5,RDKit-derived molecular descriptors,1,0.2667380734106481,0
+468,468,5,RDKit-derived molecular descriptors,1,0.2667380734106481,0
+471,471,5,RDKit-derived molecular descriptors,0,0.03994882001031733,0
+473,473,5,RDKit-derived molecular descriptors,0,0.03994882001031733,0
+487,487,5,RDKit-derived molecular descriptors,1,0.9929166666666668,1
+495,495,5,RDKit-derived molecular descriptors,1,0.16869963363150509,0
+497,497,5,RDKit-derived molecular descriptors,1,1.0,1
+502,502,5,RDKit-derived molecular descriptors,1,1.0,1
+508,508,5,RDKit-derived molecular descriptors,1,1.0,1
+1,1,1,RDKit-derived + PFAS-specific descriptors,1,0.9596599914285997,1
+3,3,1,RDKit-derived + PFAS-specific descriptors,1,0.9596599914285997,1
+12,12,1,RDKit-derived + PFAS-specific descriptors,1,0.22733464366740477,0
+15,15,1,RDKit-derived + PFAS-specific descriptors,1,0.9920753459530446,1
+20,20,1,RDKit-derived + PFAS-specific descriptors,0,0.026531287667796388,0
+21,21,1,RDKit-derived + PFAS-specific descriptors,1,0.9027577790440255,1
+22,22,1,RDKit-derived + PFAS-specific descriptors,1,0.6065121871541053,1
+23,23,1,RDKit-derived + PFAS-specific descriptors,0,0.268687602250837,0
+28,28,1,RDKit-derived + PFAS-specific descriptors,1,0.9157606697456376,1
+33,33,1,RDKit-derived + PFAS-specific descriptors,0,0.11245086835822146,0
+43,43,1,RDKit-derived + PFAS-specific descriptors,1,0.6907312800122283,1
+50,50,1,RDKit-derived + PFAS-specific descriptors,1,0.8494183174165137,1
+51,51,1,RDKit-derived + PFAS-specific descriptors,1,0.8494183174165137,1
+52,52,1,RDKit-derived + PFAS-specific descriptors,1,0.9027577790440255,1
+57,57,1,RDKit-derived + PFAS-specific descriptors,0,0.026531287667796388,0
+63,63,1,RDKit-derived + PFAS-specific descriptors,0,0.11245086835822146,0
+65,65,1,RDKit-derived + PFAS-specific descriptors,0,0.268687602250837,0
+69,69,1,RDKit-derived + PFAS-specific descriptors,1,0.8806737906215134,1
+72,72,1,RDKit-derived + PFAS-specific descriptors,1,0.9486890348254668,1
+73,73,1,RDKit-derived + PFAS-specific descriptors,0,0.9898010811125129,1
+76,76,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+77,77,1,RDKit-derived + PFAS-specific descriptors,1,0.9810925495670012,1
+80,80,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+82,82,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+85,85,1,RDKit-derived + PFAS-specific descriptors,1,0.7496983542521188,1
+88,88,1,RDKit-derived + PFAS-specific descriptors,1,0.5621789371304258,1
+92,92,1,RDKit-derived + PFAS-specific descriptors,1,0.7677911616552338,1
+99,99,1,RDKit-derived + PFAS-specific descriptors,1,0.268687602250837,0
+100,100,1,RDKit-derived + PFAS-specific descriptors,1,0.026531287667796388,0
+105,105,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+107,107,1,RDKit-derived + PFAS-specific descriptors,1,0.7740057922729143,1
+108,108,1,RDKit-derived + PFAS-specific descriptors,1,0.9209236983840374,1
+109,109,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+113,113,1,RDKit-derived + PFAS-specific descriptors,1,0.989845105882823,1
+114,114,1,RDKit-derived + PFAS-specific descriptors,1,0.9898436196535878,1
+122,122,1,RDKit-derived + PFAS-specific descriptors,1,0.5096787790890714,1
+124,124,1,RDKit-derived + PFAS-specific descriptors,0,0.34529244484670873,0
+125,125,1,RDKit-derived + PFAS-specific descriptors,1,0.6508383923191443,1
+131,131,1,RDKit-derived + PFAS-specific descriptors,0,0.5611093319452017,1
+133,133,1,RDKit-derived + PFAS-specific descriptors,1,0.49188708446085666,0
+137,137,1,RDKit-derived + PFAS-specific descriptors,1,0.9473763264513262,1
+138,138,1,RDKit-derived + PFAS-specific descriptors,1,0.8806737906215134,1
+140,140,1,RDKit-derived + PFAS-specific descriptors,1,0.9157606697456376,1
+143,143,1,RDKit-derived + PFAS-specific descriptors,1,0.9962555555555556,1
+148,148,1,RDKit-derived + PFAS-specific descriptors,1,0.8743178711811066,1
+152,152,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+153,153,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+173,173,1,RDKit-derived + PFAS-specific descriptors,0,0.20658364375427976,0
+180,180,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+183,183,1,RDKit-derived + PFAS-specific descriptors,1,0.6065121871541053,1
+196,196,1,RDKit-derived + PFAS-specific descriptors,1,0.2410086114600802,0
+202,202,1,RDKit-derived + PFAS-specific descriptors,1,0.9325977283125213,1
+207,207,1,RDKit-derived + PFAS-specific descriptors,1,0.927751399421975,1
+213,213,1,RDKit-derived + PFAS-specific descriptors,1,0.886161883533756,1
+217,217,1,RDKit-derived + PFAS-specific descriptors,1,0.9964918003565062,1
+233,233,1,RDKit-derived + PFAS-specific descriptors,1,0.268687602250837,0
+235,235,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+241,241,1,RDKit-derived + PFAS-specific descriptors,0,0.268687602250837,0
+247,247,1,RDKit-derived + PFAS-specific descriptors,1,0.20247373688535839,0
+248,248,1,RDKit-derived + PFAS-specific descriptors,1,0.8313194898316536,1
+249,249,1,RDKit-derived + PFAS-specific descriptors,1,0.920027672244026,1
+255,255,1,RDKit-derived + PFAS-specific descriptors,1,0.9170241308133193,1
+269,269,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+278,278,1,RDKit-derived + PFAS-specific descriptors,0,0.20979315324999098,0
+289,289,1,RDKit-derived + PFAS-specific descriptors,0,0.20979315324999098,0
+296,296,1,RDKit-derived + PFAS-specific descriptors,1,0.9988571428571429,1
+297,297,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+332,332,1,RDKit-derived + PFAS-specific descriptors,1,0.20979315324999098,0
+334,334,1,RDKit-derived + PFAS-specific descriptors,1,0.7215267518196524,1
+335,335,1,RDKit-derived + PFAS-specific descriptors,1,0.7215267518196524,1
+339,339,1,RDKit-derived + PFAS-specific descriptors,1,0.5444441120805202,1
+340,340,1,RDKit-derived + PFAS-specific descriptors,1,0.6682004779679751,1
+341,341,1,RDKit-derived + PFAS-specific descriptors,1,0.6682004779679751,1
+348,348,1,RDKit-derived + PFAS-specific descriptors,1,0.7529446246530374,1
+353,353,1,RDKit-derived + PFAS-specific descriptors,1,0.9554660999001711,1
+359,359,1,RDKit-derived + PFAS-specific descriptors,1,0.7735647490651987,1
+370,370,1,RDKit-derived + PFAS-specific descriptors,1,0.9455222467691081,1
+371,371,1,RDKit-derived + PFAS-specific descriptors,1,0.9157606697456376,1
+372,372,1,RDKit-derived + PFAS-specific descriptors,1,0.9228804089679122,1
+376,376,1,RDKit-derived + PFAS-specific descriptors,1,0.880681877495557,1
+382,382,1,RDKit-derived + PFAS-specific descriptors,0,0.08370402883264438,0
+396,396,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+399,399,1,RDKit-derived + PFAS-specific descriptors,1,0.20979315324999098,0
+401,401,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+403,403,1,RDKit-derived + PFAS-specific descriptors,1,0.989845105882823,1
+405,405,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+429,429,1,RDKit-derived + PFAS-specific descriptors,1,0.268687602250837,0
+435,435,1,RDKit-derived + PFAS-specific descriptors,1,0.20979315324999098,0
+436,436,1,RDKit-derived + PFAS-specific descriptors,1,0.268687602250837,0
+438,438,1,RDKit-derived + PFAS-specific descriptors,1,0.268687602250837,0
+439,439,1,RDKit-derived + PFAS-specific descriptors,1,0.268687602250837,0
+441,441,1,RDKit-derived + PFAS-specific descriptors,1,0.268687602250837,0
+447,447,1,RDKit-derived + PFAS-specific descriptors,1,0.9979285714285715,1
+451,451,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+463,463,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+465,465,1,RDKit-derived + PFAS-specific descriptors,1,0.268687602250837,0
+477,477,1,RDKit-derived + PFAS-specific descriptors,1,0.9473763264513262,1
+478,478,1,RDKit-derived + PFAS-specific descriptors,1,0.9157606697456376,1
+482,482,1,RDKit-derived + PFAS-specific descriptors,1,0.989845105882823,1
+503,503,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+505,505,1,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+511,511,1,RDKit-derived + PFAS-specific descriptors,0,0.20979315324999098,0
+512,512,1,RDKit-derived + PFAS-specific descriptors,0,0.20979315324999098,0
+6,6,2,RDKit-derived + PFAS-specific descriptors,1,0.9867078576850954,1
+7,7,2,RDKit-derived + PFAS-specific descriptors,1,0.18444582979791238,0
+8,8,2,RDKit-derived + PFAS-specific descriptors,1,0.9483562573488915,1
+9,9,2,RDKit-derived + PFAS-specific descriptors,0,0.7985324431468412,1
+17,17,2,RDKit-derived + PFAS-specific descriptors,1,0.6100353562450168,1
+29,29,2,RDKit-derived + PFAS-specific descriptors,1,0.9902594931676909,1
+32,32,2,RDKit-derived + PFAS-specific descriptors,1,0.8502738572867594,1
+38,38,2,RDKit-derived + PFAS-specific descriptors,1,0.6100353562450168,1
+41,41,2,RDKit-derived + PFAS-specific descriptors,1,0.9483562573488915,1
+49,49,2,RDKit-derived + PFAS-specific descriptors,1,0.9076254115250657,1
+53,53,2,RDKit-derived + PFAS-specific descriptors,1,0.878648083638254,1
+58,58,2,RDKit-derived + PFAS-specific descriptors,0,0.017885917023834044,0
+81,81,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+86,86,2,RDKit-derived + PFAS-specific descriptors,1,0.6339685195284687,1
+95,95,2,RDKit-derived + PFAS-specific descriptors,1,0.46490225868043217,0
+102,102,2,RDKit-derived + PFAS-specific descriptors,1,0.526617295585304,1
+103,103,2,RDKit-derived + PFAS-specific descriptors,1,0.9867078576850954,1
+106,106,2,RDKit-derived + PFAS-specific descriptors,1,0.18444582979791238,0
+110,110,2,RDKit-derived + PFAS-specific descriptors,1,0.9986029684601113,1
+111,111,2,RDKit-derived + PFAS-specific descriptors,0,0.1953394320365734,0
+116,116,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+135,135,2,RDKit-derived + PFAS-specific descriptors,1,0.46490225868043217,0
+144,144,2,RDKit-derived + PFAS-specific descriptors,1,0.46490225868043217,0
+156,156,2,RDKit-derived + PFAS-specific descriptors,1,0.9813441941693882,1
+157,157,2,RDKit-derived + PFAS-specific descriptors,1,0.9813441941693882,1
+160,160,2,RDKit-derived + PFAS-specific descriptors,1,0.9903884130664331,1
+161,161,2,RDKit-derived + PFAS-specific descriptors,1,0.9903884130664331,1
+162,162,2,RDKit-derived + PFAS-specific descriptors,1,0.804042156748742,1
+165,165,2,RDKit-derived + PFAS-specific descriptors,1,0.804042156748742,1
+169,169,2,RDKit-derived + PFAS-specific descriptors,1,0.9986029684601113,1
+175,175,2,RDKit-derived + PFAS-specific descriptors,1,0.773625302345966,1
+185,185,2,RDKit-derived + PFAS-specific descriptors,1,0.9867078576850954,1
+186,186,2,RDKit-derived + PFAS-specific descriptors,1,0.9953419003935132,1
+197,197,2,RDKit-derived + PFAS-specific descriptors,1,0.011365404300569135,0
+203,203,2,RDKit-derived + PFAS-specific descriptors,1,0.9923707296831136,1
+210,210,2,RDKit-derived + PFAS-specific descriptors,1,0.9230477879486646,1
+211,211,2,RDKit-derived + PFAS-specific descriptors,1,0.7703068913731811,1
+214,214,2,RDKit-derived + PFAS-specific descriptors,0,0.46490225868043217,0
+216,216,2,RDKit-derived + PFAS-specific descriptors,1,0.9610236478345356,1
+219,219,2,RDKit-derived + PFAS-specific descriptors,0,0.2988045014165937,0
+221,221,2,RDKit-derived + PFAS-specific descriptors,1,0.526617295585304,1
+228,228,2,RDKit-derived + PFAS-specific descriptors,1,0.9903884130664331,1
+230,230,2,RDKit-derived + PFAS-specific descriptors,1,0.1953394320365734,0
+232,232,2,RDKit-derived + PFAS-specific descriptors,1,0.6100353562450168,1
+234,234,2,RDKit-derived + PFAS-specific descriptors,1,0.9867078576850954,1
+237,237,2,RDKit-derived + PFAS-specific descriptors,1,0.526617295585304,1
+238,238,2,RDKit-derived + PFAS-specific descriptors,1,0.18444582979791238,0
+239,239,2,RDKit-derived + PFAS-specific descriptors,1,0.2988045014165937,0
+240,240,2,RDKit-derived + PFAS-specific descriptors,0,0.2988045014165937,0
+245,245,2,RDKit-derived + PFAS-specific descriptors,1,0.15993574810248776,0
+250,250,2,RDKit-derived + PFAS-specific descriptors,1,0.3573482065453493,0
+251,251,2,RDKit-derived + PFAS-specific descriptors,1,0.6628679251040327,1
+262,262,2,RDKit-derived + PFAS-specific descriptors,0,0.18444582979791238,0
+264,264,2,RDKit-derived + PFAS-specific descriptors,1,0.2988045014165937,0
+265,265,2,RDKit-derived + PFAS-specific descriptors,1,0.9986029684601113,1
+282,282,2,RDKit-derived + PFAS-specific descriptors,0,0.18444582979791238,0
+283,283,2,RDKit-derived + PFAS-specific descriptors,0,0.18444582979791238,0
+285,285,2,RDKit-derived + PFAS-specific descriptors,0,0.18444582979791238,0
+295,295,2,RDKit-derived + PFAS-specific descriptors,1,0.804042156748742,1
+302,302,2,RDKit-derived + PFAS-specific descriptors,1,0.804042156748742,1
+308,308,2,RDKit-derived + PFAS-specific descriptors,1,0.6100353562450168,1
+315,315,2,RDKit-derived + PFAS-specific descriptors,1,0.9319277593118932,1
+316,316,2,RDKit-derived + PFAS-specific descriptors,1,0.8448380578840253,1
+320,320,2,RDKit-derived + PFAS-specific descriptors,1,0.6169797128570388,1
+321,321,2,RDKit-derived + PFAS-specific descriptors,1,0.2988045014165937,0
+325,325,2,RDKit-derived + PFAS-specific descriptors,1,0.526617295585304,1
+327,327,2,RDKit-derived + PFAS-specific descriptors,1,0.18444582979791238,0
+330,330,2,RDKit-derived + PFAS-specific descriptors,1,0.526617295585304,1
+338,338,2,RDKit-derived + PFAS-specific descriptors,1,0.9027519575618268,1
+342,342,2,RDKit-derived + PFAS-specific descriptors,1,0.5184799762951111,1
+343,343,2,RDKit-derived + PFAS-specific descriptors,1,0.6026097747239734,1
+347,347,2,RDKit-derived + PFAS-specific descriptors,1,0.7979666096058333,1
+362,362,2,RDKit-derived + PFAS-specific descriptors,1,0.9008701208539338,1
+366,366,2,RDKit-derived + PFAS-specific descriptors,1,0.6992186425079927,1
+367,367,2,RDKit-derived + PFAS-specific descriptors,1,0.8448380578840253,1
+381,381,2,RDKit-derived + PFAS-specific descriptors,1,0.9172566157469406,1
+383,383,2,RDKit-derived + PFAS-specific descriptors,0,0.054156012995385194,0
+385,385,2,RDKit-derived + PFAS-specific descriptors,0,0.31981398233241914,0
+386,386,2,RDKit-derived + PFAS-specific descriptors,0,0.36231681036542607,0
+389,389,2,RDKit-derived + PFAS-specific descriptors,0,0.10354858719586399,0
+393,393,2,RDKit-derived + PFAS-specific descriptors,1,0.526617295585304,1
+397,397,2,RDKit-derived + PFAS-specific descriptors,1,0.526617295585304,1
+398,398,2,RDKit-derived + PFAS-specific descriptors,1,0.9867078576850954,1
+404,404,2,RDKit-derived + PFAS-specific descriptors,1,0.18444582979791238,0
+411,411,2,RDKit-derived + PFAS-specific descriptors,0,0.2988045014165937,0
+428,428,2,RDKit-derived + PFAS-specific descriptors,1,0.2988045014165937,0
+434,434,2,RDKit-derived + PFAS-specific descriptors,1,0.8991496560963191,1
+445,445,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+453,453,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+455,455,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+458,458,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+470,470,2,RDKit-derived + PFAS-specific descriptors,0,0.04229035436603531,0
+472,472,2,RDKit-derived + PFAS-specific descriptors,0,0.04229035436603531,0
+476,476,2,RDKit-derived + PFAS-specific descriptors,1,0.46490225868043217,0
+484,484,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+492,492,2,RDKit-derived + PFAS-specific descriptors,1,0.9867078576850954,1
+493,493,2,RDKit-derived + PFAS-specific descriptors,1,0.9953419003935132,1
+494,494,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+496,496,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+498,498,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+501,501,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+506,506,2,RDKit-derived + PFAS-specific descriptors,1,0.9999090909090909,1
+509,509,2,RDKit-derived + PFAS-specific descriptors,1,0.18444582979791238,0
+10,10,3,RDKit-derived + PFAS-specific descriptors,1,0.7210491277458134,1
+13,13,3,RDKit-derived + PFAS-specific descriptors,1,0.6049836616954771,1
+19,19,3,RDKit-derived + PFAS-specific descriptors,0,0.04442475437577703,0
+26,26,3,RDKit-derived + PFAS-specific descriptors,1,0.9565483496041126,1
+27,27,3,RDKit-derived + PFAS-specific descriptors,1,0.9671681538991977,1
+31,31,3,RDKit-derived + PFAS-specific descriptors,1,0.21789747046983643,0
+36,36,3,RDKit-derived + PFAS-specific descriptors,1,0.9229899322436996,1
+44,44,3,RDKit-derived + PFAS-specific descriptors,1,0.6049836616954771,1
+56,56,3,RDKit-derived + PFAS-specific descriptors,0,0.04442475437577703,0
+59,59,3,RDKit-derived + PFAS-specific descriptors,0,0.027335921151058432,0
+62,62,3,RDKit-derived + PFAS-specific descriptors,0,0.0797489077010329,0
+68,68,3,RDKit-derived + PFAS-specific descriptors,0,0.44135542760486235,0
+74,74,3,RDKit-derived + PFAS-specific descriptors,1,0.8122049431662834,1
+75,75,3,RDKit-derived + PFAS-specific descriptors,1,0.681086633519851,1
+91,91,3,RDKit-derived + PFAS-specific descriptors,1,0.7654499929064692,1
+93,93,3,RDKit-derived + PFAS-specific descriptors,1,0.9521215153499925,1
+112,112,3,RDKit-derived + PFAS-specific descriptors,1,0.21789747046983643,0
+117,117,3,RDKit-derived + PFAS-specific descriptors,1,0.7377714900980222,1
+119,119,3,RDKit-derived + PFAS-specific descriptors,1,0.9926575120464765,1
+123,123,3,RDKit-derived + PFAS-specific descriptors,0,0.44745332768293494,0
+126,126,3,RDKit-derived + PFAS-specific descriptors,1,0.7468311695077117,1
+130,130,3,RDKit-derived + PFAS-specific descriptors,0,0.3022435751215458,0
+141,141,3,RDKit-derived + PFAS-specific descriptors,1,0.978799727907688,1
+142,142,3,RDKit-derived + PFAS-specific descriptors,1,0.993092794011544,1
+145,145,3,RDKit-derived + PFAS-specific descriptors,0,0.5999240746693805,1
+150,150,3,RDKit-derived + PFAS-specific descriptors,1,0.9999583333333334,1
+151,151,3,RDKit-derived + PFAS-specific descriptors,1,0.9999583333333334,1
+154,154,3,RDKit-derived + PFAS-specific descriptors,1,0.9935101407903248,1
+158,158,3,RDKit-derived + PFAS-specific descriptors,1,0.9943691397252775,1
+174,174,3,RDKit-derived + PFAS-specific descriptors,1,0.6989374980119156,1
+176,176,3,RDKit-derived + PFAS-specific descriptors,1,0.7687336940196642,1
+177,177,3,RDKit-derived + PFAS-specific descriptors,1,0.7687336940196642,1
+181,181,3,RDKit-derived + PFAS-specific descriptors,1,0.9996875,1
+182,182,3,RDKit-derived + PFAS-specific descriptors,1,0.7377714900980222,1
+187,187,3,RDKit-derived + PFAS-specific descriptors,1,0.9926208335283017,1
+190,190,3,RDKit-derived + PFAS-specific descriptors,1,0.17006438574289756,0
+193,193,3,RDKit-derived + PFAS-specific descriptors,1,0.9388061774136864,1
+195,195,3,RDKit-derived + PFAS-specific descriptors,1,0.5543000147413593,1
+199,199,3,RDKit-derived + PFAS-specific descriptors,1,0.993092794011544,1
+200,200,3,RDKit-derived + PFAS-specific descriptors,1,0.9978440476190478,1
+201,201,3,RDKit-derived + PFAS-specific descriptors,1,0.6049836616954771,1
+206,206,3,RDKit-derived + PFAS-specific descriptors,0,0.1984572861146709,0
+212,212,3,RDKit-derived + PFAS-specific descriptors,1,0.9155112227797663,1
+215,215,3,RDKit-derived + PFAS-specific descriptors,1,0.9348436707920176,1
+226,226,3,RDKit-derived + PFAS-specific descriptors,1,0.9999583333333334,1
+231,231,3,RDKit-derived + PFAS-specific descriptors,1,0.9189082342261392,1
+243,243,3,RDKit-derived + PFAS-specific descriptors,0,0.8957322072917236,1
+253,253,3,RDKit-derived + PFAS-specific descriptors,1,0.8054029855892803,1
+254,254,3,RDKit-derived + PFAS-specific descriptors,1,0.8617751740162294,1
+256,256,3,RDKit-derived + PFAS-specific descriptors,1,0.17006438574289756,0
+268,268,3,RDKit-derived + PFAS-specific descriptors,1,0.9926575120464765,1
+271,271,3,RDKit-derived + PFAS-specific descriptors,1,0.17006438574289756,0
+272,272,3,RDKit-derived + PFAS-specific descriptors,1,0.17006438574289756,0
+279,279,3,RDKit-derived + PFAS-specific descriptors,0,0.17006438574289756,0
+287,287,3,RDKit-derived + PFAS-specific descriptors,0,0.17006438574289756,0
+290,290,3,RDKit-derived + PFAS-specific descriptors,1,0.9999583333333334,1
+291,291,3,RDKit-derived + PFAS-specific descriptors,1,0.9850907969710604,1
+293,293,3,RDKit-derived + PFAS-specific descriptors,1,0.9943691397252775,1
+299,299,3,RDKit-derived + PFAS-specific descriptors,1,0.9935101407903248,1
+303,303,3,RDKit-derived + PFAS-specific descriptors,1,0.9999583333333334,1
+313,313,3,RDKit-derived + PFAS-specific descriptors,1,0.8120964289013809,1
+317,317,3,RDKit-derived + PFAS-specific descriptors,1,0.9797730327743054,1
+318,318,3,RDKit-derived + PFAS-specific descriptors,1,0.8705912178099678,1
+319,319,3,RDKit-derived + PFAS-specific descriptors,1,0.8054029855892803,1
+322,322,3,RDKit-derived + PFAS-specific descriptors,1,0.9996875,1
+336,336,3,RDKit-derived + PFAS-specific descriptors,1,0.7936221331116606,1
+337,337,3,RDKit-derived + PFAS-specific descriptors,1,0.8696854844914416,1
+346,346,3,RDKit-derived + PFAS-specific descriptors,1,0.8230994430376303,1
+349,349,3,RDKit-derived + PFAS-specific descriptors,1,0.6049836616954771,1
+352,352,3,RDKit-derived + PFAS-specific descriptors,1,0.8705912178099678,1
+355,355,3,RDKit-derived + PFAS-specific descriptors,1,0.9538453576823507,1
+357,357,3,RDKit-derived + PFAS-specific descriptors,1,0.9063941268913407,1
+360,360,3,RDKit-derived + PFAS-specific descriptors,1,0.8701622546750765,1
+363,363,3,RDKit-derived + PFAS-specific descriptors,1,0.7981580585768163,1
+365,365,3,RDKit-derived + PFAS-specific descriptors,1,0.823872552027018,1
+369,369,3,RDKit-derived + PFAS-specific descriptors,1,0.9416411798636376,1
+374,374,3,RDKit-derived + PFAS-specific descriptors,1,0.9293312116382109,1
+378,378,3,RDKit-derived + PFAS-specific descriptors,1,0.8368730795470029,1
+384,384,3,RDKit-derived + PFAS-specific descriptors,0,0.08172700947941279,0
+387,387,3,RDKit-derived + PFAS-specific descriptors,0,0.38711101153343824,0
+388,388,3,RDKit-derived + PFAS-specific descriptors,0,0.2447360368784023,0
+390,390,3,RDKit-derived + PFAS-specific descriptors,0,0.2420539698850274,0
+395,395,3,RDKit-derived + PFAS-specific descriptors,0,0.7377714900980222,1
+408,408,3,RDKit-derived + PFAS-specific descriptors,1,0.9943691397252775,1
+416,416,3,RDKit-derived + PFAS-specific descriptors,1,0.9155112227797663,1
+417,417,3,RDKit-derived + PFAS-specific descriptors,1,0.17006438574289756,0
+418,418,3,RDKit-derived + PFAS-specific descriptors,1,0.1984572861146709,0
+421,421,3,RDKit-derived + PFAS-specific descriptors,1,0.21789747046983643,0
+427,427,3,RDKit-derived + PFAS-specific descriptors,1,0.9718483655733658,1
+430,430,3,RDKit-derived + PFAS-specific descriptors,1,0.21789747046983643,0
+431,431,3,RDKit-derived + PFAS-specific descriptors,1,0.9996875,1
+440,440,3,RDKit-derived + PFAS-specific descriptors,1,0.21789747046983643,0
+450,450,3,RDKit-derived + PFAS-specific descriptors,1,0.9996875,1
+462,462,3,RDKit-derived + PFAS-specific descriptors,1,0.9999583333333334,1
+466,466,3,RDKit-derived + PFAS-specific descriptors,1,0.21789747046983643,0
+467,467,3,RDKit-derived + PFAS-specific descriptors,1,0.21789747046983643,0
+469,469,3,RDKit-derived + PFAS-specific descriptors,1,0.21789747046983643,0
+480,480,3,RDKit-derived + PFAS-specific descriptors,1,0.9996875,1
+481,481,3,RDKit-derived + PFAS-specific descriptors,1,0.7377714900980222,1
+486,486,3,RDKit-derived + PFAS-specific descriptors,1,0.9926575120464765,1
+490,490,3,RDKit-derived + PFAS-specific descriptors,1,0.9996875,1
+500,500,3,RDKit-derived + PFAS-specific descriptors,1,0.9996875,1
+504,504,3,RDKit-derived + PFAS-specific descriptors,1,0.9996875,1
+2,2,4,RDKit-derived + PFAS-specific descriptors,1,0.6190594229570565,1
+5,5,4,RDKit-derived + PFAS-specific descriptors,1,0.3822535268447514,0
+14,14,4,RDKit-derived + PFAS-specific descriptors,1,0.9616181372080063,1
+18,18,4,RDKit-derived + PFAS-specific descriptors,1,0.02770870114925631,0
+24,24,4,RDKit-derived + PFAS-specific descriptors,1,0.8739963830132416,1
+25,25,4,RDKit-derived + PFAS-specific descriptors,1,0.33333079907338903,0
+37,37,4,RDKit-derived + PFAS-specific descriptors,1,0.971083257232963,1
+39,39,4,RDKit-derived + PFAS-specific descriptors,1,0.4560466945780363,0
+46,46,4,RDKit-derived + PFAS-specific descriptors,1,0.4560466945780363,0
+48,48,4,RDKit-derived + PFAS-specific descriptors,1,0.4560466945780363,0
+54,54,4,RDKit-derived + PFAS-specific descriptors,1,0.9448603516828951,1
+55,55,4,RDKit-derived + PFAS-specific descriptors,0,0.02770870114925631,0
+61,61,4,RDKit-derived + PFAS-specific descriptors,0,0.07207958778850033,0
+64,64,4,RDKit-derived + PFAS-specific descriptors,0,0.3822535268447514,0
+66,66,4,RDKit-derived + PFAS-specific descriptors,0,0.3822535268447514,0
+70,70,4,RDKit-derived + PFAS-specific descriptors,1,0.33333079907338903,0
+79,79,4,RDKit-derived + PFAS-specific descriptors,1,0.7393877605031588,1
+83,83,4,RDKit-derived + PFAS-specific descriptors,1,0.9986994019138756,1
+84,84,4,RDKit-derived + PFAS-specific descriptors,1,0.7278825856653794,1
+98,98,4,RDKit-derived + PFAS-specific descriptors,1,0.9852498536554781,1
+101,101,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+121,121,4,RDKit-derived + PFAS-specific descriptors,1,0.6732689905534625,1
+127,127,4,RDKit-derived + PFAS-specific descriptors,1,0.6980388732730551,1
+129,129,4,RDKit-derived + PFAS-specific descriptors,0,0.6380374896859311,1
+132,132,4,RDKit-derived + PFAS-specific descriptors,1,0.7432183855315373,1
+139,139,4,RDKit-derived + PFAS-specific descriptors,1,0.8766797303405591,1
+147,147,4,RDKit-derived + PFAS-specific descriptors,1,0.8282059031255354,1
+149,149,4,RDKit-derived + PFAS-specific descriptors,1,0.7619270912972109,1
+164,164,4,RDKit-derived + PFAS-specific descriptors,1,0.9084169024634449,1
+167,167,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+179,179,4,RDKit-derived + PFAS-specific descriptors,1,0.7897608474917588,1
+188,188,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+191,191,4,RDKit-derived + PFAS-specific descriptors,1,0.23805807366364548,0
+192,192,4,RDKit-derived + PFAS-specific descriptors,1,0.8904736074497652,1
+194,194,4,RDKit-derived + PFAS-specific descriptors,1,0.7512353084922762,1
+208,208,4,RDKit-derived + PFAS-specific descriptors,1,0.7589844403419854,1
+209,209,4,RDKit-derived + PFAS-specific descriptors,1,0.8524722411290789,1
+224,224,4,RDKit-derived + PFAS-specific descriptors,0,0.23805807366364548,0
+229,229,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+242,242,4,RDKit-derived + PFAS-specific descriptors,1,0.357122004191279,0
+244,244,4,RDKit-derived + PFAS-specific descriptors,1,0.33333079907338903,0
+246,246,4,RDKit-derived + PFAS-specific descriptors,1,0.9914454832042434,1
+257,257,4,RDKit-derived + PFAS-specific descriptors,1,0.8478974515891463,1
+259,259,4,RDKit-derived + PFAS-specific descriptors,1,0.9894593609549504,1
+261,261,4,RDKit-derived + PFAS-specific descriptors,1,0.8904736074497652,1
+274,274,4,RDKit-derived + PFAS-specific descriptors,1,0.8168670017330827,1
+275,275,4,RDKit-derived + PFAS-specific descriptors,1,0.8168670017330827,1
+276,276,4,RDKit-derived + PFAS-specific descriptors,1,0.8168670017330827,1
+277,277,4,RDKit-derived + PFAS-specific descriptors,0,0.23805807366364548,0
+280,280,4,RDKit-derived + PFAS-specific descriptors,0,0.23805807366364548,0
+286,286,4,RDKit-derived + PFAS-specific descriptors,0,0.23805807366364548,0
+294,294,4,RDKit-derived + PFAS-specific descriptors,1,0.0952884562476041,0
+298,298,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+301,301,4,RDKit-derived + PFAS-specific descriptors,1,0.0952884562476041,0
+306,306,4,RDKit-derived + PFAS-specific descriptors,1,0.0952884562476041,0
+307,307,4,RDKit-derived + PFAS-specific descriptors,1,0.9084169024634449,1
+310,310,4,RDKit-derived + PFAS-specific descriptors,1,0.9914454832042434,1
+312,312,4,RDKit-derived + PFAS-specific descriptors,1,0.870163003751305,1
+314,314,4,RDKit-derived + PFAS-specific descriptors,1,0.8551516430667676,1
+324,324,4,RDKit-derived + PFAS-specific descriptors,1,0.9866233203691792,1
+328,328,4,RDKit-derived + PFAS-specific descriptors,0,0.3822535268447514,0
+329,329,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+331,331,4,RDKit-derived + PFAS-specific descriptors,1,0.9894593609549504,1
+345,345,4,RDKit-derived + PFAS-specific descriptors,1,0.8831849405807161,1
+350,350,4,RDKit-derived + PFAS-specific descriptors,1,0.8143619683168543,1
+354,354,4,RDKit-derived + PFAS-specific descriptors,1,0.9914454832042434,1
+356,356,4,RDKit-derived + PFAS-specific descriptors,1,0.9749885007335738,1
+368,368,4,RDKit-derived + PFAS-specific descriptors,1,0.938238122815816,1
+373,373,4,RDKit-derived + PFAS-specific descriptors,1,0.9149735239049062,1
+379,379,4,RDKit-derived + PFAS-specific descriptors,1,0.9616181372080063,1
+380,380,4,RDKit-derived + PFAS-specific descriptors,1,0.9461790869995289,1
+394,394,4,RDKit-derived + PFAS-specific descriptors,0,0.7254952854635807,1
+400,400,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+402,402,4,RDKit-derived + PFAS-specific descriptors,1,0.7254952854635807,1
+409,409,4,RDKit-derived + PFAS-specific descriptors,1,0.0952884562476041,0
+412,412,4,RDKit-derived + PFAS-specific descriptors,0,0.3822535268447514,0
+413,413,4,RDKit-derived + PFAS-specific descriptors,0,0.3822535268447514,0
+415,415,4,RDKit-derived + PFAS-specific descriptors,1,0.7096499632214363,1
+419,419,4,RDKit-derived + PFAS-specific descriptors,1,0.5981599420687332,1
+424,424,4,RDKit-derived + PFAS-specific descriptors,1,0.9986994019138756,1
+426,426,4,RDKit-derived + PFAS-specific descriptors,1,0.9912475856925436,1
+432,432,4,RDKit-derived + PFAS-specific descriptors,1,0.7254952854635807,1
+433,433,4,RDKit-derived + PFAS-specific descriptors,1,0.9894593609549504,1
+443,443,4,RDKit-derived + PFAS-specific descriptors,1,0.9946372071227741,1
+446,446,4,RDKit-derived + PFAS-specific descriptors,1,0.9946372071227741,1
+449,449,4,RDKit-derived + PFAS-specific descriptors,1,0.9946372071227741,1
+452,452,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+454,454,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+456,456,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+459,459,4,RDKit-derived + PFAS-specific descriptors,1,0.9986994019138756,1
+461,461,4,RDKit-derived + PFAS-specific descriptors,1,0.9986994019138756,1
+474,474,4,RDKit-derived + PFAS-specific descriptors,0,0.02770870114925631,0
+475,475,4,RDKit-derived + PFAS-specific descriptors,0,0.02770870114925631,0
+479,479,4,RDKit-derived + PFAS-specific descriptors,1,0.9749885007335738,1
+483,483,4,RDKit-derived + PFAS-specific descriptors,1,0.9866233203691792,1
+485,485,4,RDKit-derived + PFAS-specific descriptors,1,0.7254952854635807,1
+488,488,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+489,489,4,RDKit-derived + PFAS-specific descriptors,1,0.23805807366364548,0
+491,491,4,RDKit-derived + PFAS-specific descriptors,1,0.7254952854635807,1
+499,499,4,RDKit-derived + PFAS-specific descriptors,1,0.9986994019138756,1
+507,507,4,RDKit-derived + PFAS-specific descriptors,1,0.9997454545454546,1
+510,510,4,RDKit-derived + PFAS-specific descriptors,0,0.23805807366364548,0
+0,0,5,RDKit-derived + PFAS-specific descriptors,1,0.9607679266475095,1
+4,4,5,RDKit-derived + PFAS-specific descriptors,1,0.7553975732825093,1
+11,11,5,RDKit-derived + PFAS-specific descriptors,1,0.9607679266475095,1
+16,16,5,RDKit-derived + PFAS-specific descriptors,0,0.9964177327376411,1
+30,30,5,RDKit-derived + PFAS-specific descriptors,0,0.7787593457197519,1
+34,34,5,RDKit-derived + PFAS-specific descriptors,0,0.05197081293165442,0
+35,35,5,RDKit-derived + PFAS-specific descriptors,1,0.9517347778611287,1
+40,40,5,RDKit-derived + PFAS-specific descriptors,1,0.9607679266475095,1
+42,42,5,RDKit-derived + PFAS-specific descriptors,1,0.9607679266475095,1
+45,45,5,RDKit-derived + PFAS-specific descriptors,1,0.9964177327376411,1
+47,47,5,RDKit-derived + PFAS-specific descriptors,1,0.5109602968435576,1
+60,60,5,RDKit-derived + PFAS-specific descriptors,0,0.05197081293165442,0
+67,67,5,RDKit-derived + PFAS-specific descriptors,0,0.4324153387235345,0
+71,71,5,RDKit-derived + PFAS-specific descriptors,1,0.7747829947177004,1
+78,78,5,RDKit-derived + PFAS-specific descriptors,1,0.9838961492577035,1
+87,87,5,RDKit-derived + PFAS-specific descriptors,1,0.9256548914539284,1
+89,89,5,RDKit-derived + PFAS-specific descriptors,1,0.8952129700523016,1
+90,90,5,RDKit-derived + PFAS-specific descriptors,1,0.7037753620411851,1
+94,94,5,RDKit-derived + PFAS-specific descriptors,1,0.9998431372549019,1
+96,96,5,RDKit-derived + PFAS-specific descriptors,1,0.9514813740824279,1
+97,97,5,RDKit-derived + PFAS-specific descriptors,1,0.9301532204929571,1
+104,104,5,RDKit-derived + PFAS-specific descriptors,1,0.9892372369292793,1
+115,115,5,RDKit-derived + PFAS-specific descriptors,1,0.17472596935271484,0
+118,118,5,RDKit-derived + PFAS-specific descriptors,1,0.17472596935271484,0
+120,120,5,RDKit-derived + PFAS-specific descriptors,1,0.7516115813959002,1
+128,128,5,RDKit-derived + PFAS-specific descriptors,1,0.15295851349098305,0
+134,134,5,RDKit-derived + PFAS-specific descriptors,1,0.4043705619736353,0
+136,136,5,RDKit-derived + PFAS-specific descriptors,1,0.9514813740824279,1
+146,146,5,RDKit-derived + PFAS-specific descriptors,1,0.8944163855226418,1
+155,155,5,RDKit-derived + PFAS-specific descriptors,1,0.9384595771593932,1
+159,159,5,RDKit-derived + PFAS-specific descriptors,1,0.9838961492577035,1
+163,163,5,RDKit-derived + PFAS-specific descriptors,1,0.9565941505558904,1
+166,166,5,RDKit-derived + PFAS-specific descriptors,1,0.9998431372549019,1
+168,168,5,RDKit-derived + PFAS-specific descriptors,1,0.9998431372549019,1
+170,170,5,RDKit-derived + PFAS-specific descriptors,0,0.2874268475369191,0
+171,171,5,RDKit-derived + PFAS-specific descriptors,0,0.2874268475369191,0
+172,172,5,RDKit-derived + PFAS-specific descriptors,0,0.2874268475369191,0
+178,178,5,RDKit-derived + PFAS-specific descriptors,1,0.7037753620411851,1
+184,184,5,RDKit-derived + PFAS-specific descriptors,1,0.9939811454167614,1
+189,189,5,RDKit-derived + PFAS-specific descriptors,1,0.9992000000000001,1
+198,198,5,RDKit-derived + PFAS-specific descriptors,1,0.9801507375746422,1
+204,204,5,RDKit-derived + PFAS-specific descriptors,1,0.9762936446612118,1
+205,205,5,RDKit-derived + PFAS-specific descriptors,1,0.17472596935271484,0
+218,218,5,RDKit-derived + PFAS-specific descriptors,1,0.2676867289303001,0
+220,220,5,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+222,222,5,RDKit-derived + PFAS-specific descriptors,1,0.9939811454167614,1
+223,223,5,RDKit-derived + PFAS-specific descriptors,1,0.9992000000000001,1
+225,225,5,RDKit-derived + PFAS-specific descriptors,1,0.9923192717086834,1
+227,227,5,RDKit-derived + PFAS-specific descriptors,1,0.9384595771593932,1
+236,236,5,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+252,252,5,RDKit-derived + PFAS-specific descriptors,1,0.9964177327376411,1
+258,258,5,RDKit-derived + PFAS-specific descriptors,1,0.2676867289303001,0
+260,260,5,RDKit-derived + PFAS-specific descriptors,1,0.6165446867117894,1
+263,263,5,RDKit-derived + PFAS-specific descriptors,1,0.9998431372549019,1
+266,266,5,RDKit-derived + PFAS-specific descriptors,1,0.9838961492577035,1
+267,267,5,RDKit-derived + PFAS-specific descriptors,1,0.2874268475369191,0
+270,270,5,RDKit-derived + PFAS-specific descriptors,1,0.17472596935271484,0
+273,273,5,RDKit-derived + PFAS-specific descriptors,1,0.17472596935271484,0
+281,281,5,RDKit-derived + PFAS-specific descriptors,0,0.17472596935271484,0
+284,284,5,RDKit-derived + PFAS-specific descriptors,0,0.17472596935271484,0
+288,288,5,RDKit-derived + PFAS-specific descriptors,0,0.17472596935271484,0
+292,292,5,RDKit-derived + PFAS-specific descriptors,1,0.9384595771593932,1
+300,300,5,RDKit-derived + PFAS-specific descriptors,1,0.9838961492577035,1
+304,304,5,RDKit-derived + PFAS-specific descriptors,1,0.9384595771593932,1
+305,305,5,RDKit-derived + PFAS-specific descriptors,1,0.9838961492577035,1
+309,309,5,RDKit-derived + PFAS-specific descriptors,1,0.8356247827881486,1
+311,311,5,RDKit-derived + PFAS-specific descriptors,1,0.9265502620748901,1
+323,323,5,RDKit-derived + PFAS-specific descriptors,1,0.9992000000000001,1
+326,326,5,RDKit-derived + PFAS-specific descriptors,1,0.9939811454167614,1
+333,333,5,RDKit-derived + PFAS-specific descriptors,1,0.881342928040942,1
+344,344,5,RDKit-derived + PFAS-specific descriptors,1,0.8356247827881486,1
+351,351,5,RDKit-derived + PFAS-specific descriptors,1,0.5109602968435576,1
+358,358,5,RDKit-derived + PFAS-specific descriptors,1,0.8894263667893562,1
+361,361,5,RDKit-derived + PFAS-specific descriptors,1,0.690312563944041,1
+364,364,5,RDKit-derived + PFAS-specific descriptors,1,0.9194088100084852,1
+375,375,5,RDKit-derived + PFAS-specific descriptors,1,0.948629486460927,1
+377,377,5,RDKit-derived + PFAS-specific descriptors,1,0.9339005125900444,1
+391,391,5,RDKit-derived + PFAS-specific descriptors,0,0.2827729532108741,0
+392,392,5,RDKit-derived + PFAS-specific descriptors,1,0.9464427233842867,1
+406,406,5,RDKit-derived + PFAS-specific descriptors,1,0.9998431372549019,1
+407,407,5,RDKit-derived + PFAS-specific descriptors,1,0.9384595771593932,1
+410,410,5,RDKit-derived + PFAS-specific descriptors,0,0.2676867289303001,0
+414,414,5,RDKit-derived + PFAS-specific descriptors,1,0.8284401010590965,1
+420,420,5,RDKit-derived + PFAS-specific descriptors,1,0.6587751601441192,1
+422,422,5,RDKit-derived + PFAS-specific descriptors,1,0.2676867289303001,0
+423,423,5,RDKit-derived + PFAS-specific descriptors,1,0.6165446867117894,1
+425,425,5,RDKit-derived + PFAS-specific descriptors,1,0.9384595771593932,1
+437,437,5,RDKit-derived + PFAS-specific descriptors,1,0.2676867289303001,0
+442,442,5,RDKit-derived + PFAS-specific descriptors,0,0.2676867289303001,0
+444,444,5,RDKit-derived + PFAS-specific descriptors,1,0.9986666666666667,1
+448,448,5,RDKit-derived + PFAS-specific descriptors,1,0.9986666666666667,1
+457,457,5,RDKit-derived + PFAS-specific descriptors,1,0.9998431372549019,1
+460,460,5,RDKit-derived + PFAS-specific descriptors,1,0.9998431372549019,1
+464,464,5,RDKit-derived + PFAS-specific descriptors,1,0.2676867289303001,0
+468,468,5,RDKit-derived + PFAS-specific descriptors,1,0.2676867289303001,0
+471,471,5,RDKit-derived + PFAS-specific descriptors,0,0.0425021495053996,0
+473,473,5,RDKit-derived + PFAS-specific descriptors,0,0.0425021495053996,0
+487,487,5,RDKit-derived + PFAS-specific descriptors,1,0.9892372369292793,1
+495,495,5,RDKit-derived + PFAS-specific descriptors,1,0.17472596935271484,0
+497,497,5,RDKit-derived + PFAS-specific descriptors,1,0.9998431372549019,1
+502,502,5,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+508,508,5,RDKit-derived + PFAS-specific descriptors,1,1.0,1
+1,1,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8822098832548471,1
+3,3,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9308371061641312,1
+12,12,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.22609448391784112,0
+15,15,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9914312300018823,1
+20,20,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.008985766772032914,0
+21,21,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8906583818513306,1
+22,22,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9196721823439737,1
+23,23,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.6754994898817919,1
+28,28,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9523515081525654,1
+33,33,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.17129614301629648,0
+43,43,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6777220417231047,1
+50,50,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7899694692878112,1
+51,51,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8052489564672983,1
+52,52,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8238557383369479,1
+57,57,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.012517756820964492,0
+63,63,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.08795058187245942,0
+65,65,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.10075118104158026,0
+69,69,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9116330089915768,1
+72,72,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9516304465030841,1
+73,73,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.9882449625426002,1
+76,76,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9896969474969475,1
+77,77,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9451142299729254,1
+80,80,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9964850427350427,1
+82,82,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.984817857142857,1
+85,85,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7025040043290044,1
+88,88,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7601574131539932,1
+92,92,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8236996321850923,1
+99,99,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3000788572682766,0
+100,100,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.12578265014936824,0
+105,105,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9853735129082828,1
+107,107,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5303405113749056,1
+108,108,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9459371982237713,1
+109,109,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9964850427350427,1
+113,113,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9507863929858748,1
+114,114,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9850830687681985,1
+122,122,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5171935746696398,1
+124,124,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.32726582644009433,0
+125,125,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6331739487400135,1
+131,131,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.5001570268072113,1
+133,133,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.4564577085355158,0
+137,137,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9497993395493395,1
+138,138,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8448639613725288,1
+140,140,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9477140325562664,1
+143,143,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9922343137254902,1
+148,148,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8707841797091797,1
+152,152,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9896969474969475,1
+153,153,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9896969474969475,1
+173,173,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.05973805679204677,0
+180,180,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9999565217391305,1
+183,183,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6739913891661651,1
+196,196,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.31195382536914984,0
+202,202,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9495070465843707,1
+207,207,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9103993131438903,1
+213,213,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.774288926433044,1
+217,217,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9063764374514375,1
+233,233,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.760232564833782,1
+235,235,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9978565217391304,1
+241,241,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.3000788572682766,0
+247,247,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3344972479575848,0
+248,248,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7668029312243292,1
+249,249,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.88511019153471,1
+255,255,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8392464437528463,1
+269,269,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9978565217391304,1
+278,278,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.08093977594514849,0
+289,289,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.08093977594514849,0
+296,296,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.996292589763178,1
+297,297,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9964850427350427,1
+332,332,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.410694134986256,0
+334,334,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5757931607731855,1
+335,335,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6413169719611308,1
+339,339,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5080899492453934,1
+340,340,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.596687051574721,1
+341,341,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6720891339210538,1
+348,348,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.757559279517465,1
+353,353,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9724802559759083,1
+359,359,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7625757748281167,1
+370,370,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9779440725940722,1
+371,371,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9523515081525654,1
+372,372,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.928419877671348,1
+376,376,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9195919910498854,1
+382,382,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.0703153976675507,0
+396,396,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9331607831639801,1
+399,399,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5873121993401978,1
+401,401,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9331607831639801,1
+403,403,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8076030387910499,1
+405,405,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9561728831554918,1
+429,429,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3000788572682766,0
+435,435,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5671527529267891,1
+436,436,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.760232564833782,1
+438,438,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.760232564833782,1
+439,439,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6798356379883594,1
+441,441,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3000788572682766,0
+447,447,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.997423188405797,1
+451,451,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9999565217391305,1
+463,463,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9994017094017094,1
+465,465,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.827194635829611,1
+477,477,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.889257312132312,1
+478,478,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8880520337991269,1
+482,482,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9889480122109803,1
+503,503,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9999565217391305,1
+505,505,1,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9999565217391305,1
+511,511,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.08093977594514849,0
+512,512,1,RDKit-derived + PFAS-specific + environmental descriptors,0,0.08093977594514849,0
+6,6,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9884817322546734,1
+7,7,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6423280615605712,1
+8,8,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9425073774953341,1
+9,9,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.7748239417164374,1
+17,17,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6538514151947161,1
+29,29,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9950402930402931,1
+32,32,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8154083446577689,1
+38,38,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5974530977570797,1
+41,41,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9425073774953341,1
+49,49,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9124505956505955,1
+53,53,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8420694685551847,1
+58,58,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.010427786228156398,0
+81,81,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9954,1
+86,86,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6102409624209038,1
+95,95,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5881161848385527,1
+102,102,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9084888525669469,1
+103,103,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9694954334661153,1
+106,106,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.05998842580144586,0
+110,110,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+111,111,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.2304855469313942,0
+116,116,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9991428571428571,1
+135,135,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7113617479613609,1
+144,144,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5324150136098273,1
+156,156,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.939391732399008,1
+157,157,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.939391732399008,1
+160,160,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9611507255214686,1
+161,161,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9611507255214686,1
+162,162,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7752724334428089,1
+165,165,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7314679173706456,1
+169,169,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9938920634920635,1
+175,175,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7491738592465251,1
+185,185,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9643010026901204,1
+186,186,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9746480378375663,1
+197,197,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.07857131335316175,0
+203,203,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9969736263736264,1
+210,210,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9451898582673935,1
+211,211,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8743083141428484,1
+214,214,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.42944862462247085,0
+216,216,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8710106931095396,1
+219,219,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.13687237933301147,0
+221,221,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5033283429405022,1
+228,228,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9879447933559389,1
+230,230,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3707632835189265,0
+232,232,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5974530977570797,1
+234,234,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9884817322546734,1
+237,237,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8484950371464134,1
+238,238,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6423280615605712,1
+239,239,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.320188387124582,0
+240,240,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.320188387124582,0
+245,245,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3540506216835135,0
+250,250,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.44343024389325203,0
+251,251,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.713413335134076,1
+262,262,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.05998842580144586,0
+264,264,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6869126482964927,1
+265,265,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+282,282,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.05998842580144586,0
+283,283,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.05998842580144586,0
+285,285,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.05998842580144586,0
+295,295,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8523844118915647,1
+302,302,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7752724334428089,1
+308,308,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7571779088997921,1
+315,315,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9299268173003467,1
+316,316,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8495883690614913,1
+320,320,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6688714469683653,1
+321,321,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6869126482964927,1
+325,325,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8484950371464134,1
+327,327,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6423280615605712,1
+330,330,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5287645484017073,1
+338,338,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8447533679411283,1
+342,342,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.498621358027616,0
+343,343,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5509700658310295,1
+347,347,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7309155364635589,1
+362,362,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8589196159316745,1
+366,366,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8060536244570143,1
+367,367,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8939690210172967,1
+381,381,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9607707813428402,1
+383,383,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.026344242189349203,0
+385,385,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.3050228734887404,0
+386,386,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.3567829643782431,0
+389,389,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.10329362157891571,0
+393,393,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.2854345756963448,0
+397,397,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.2691147567445632,0
+398,398,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8502697228588407,1
+404,404,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6728538523337483,1
+411,411,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.04995304836124319,0
+428,428,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6869126482964927,1
+434,434,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8695823316581686,1
+445,445,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9985714285714286,1
+453,453,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+455,455,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+458,458,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9993333333333333,1
+470,470,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.04985457325802071,0
+472,472,2,RDKit-derived + PFAS-specific + environmental descriptors,0,0.04985457325802071,0
+476,476,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5324150136098273,1
+484,484,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+492,492,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9884817322546734,1
+493,493,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9890182689427972,1
+494,494,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+496,496,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+498,498,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+501,501,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+506,506,2,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+509,509,2,RDKit-derived + PFAS-specific + environmental descriptors,1,0.05998842580144586,0
+10,10,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6454297280573029,1
+13,13,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7577600578772554,1
+19,19,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.29119321023596156,0
+26,26,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9388527306027306,1
+27,27,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9705479797979797,1
+31,31,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5418058262293025,1
+36,36,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8825499048171433,1
+44,44,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6179868882414168,1
+56,56,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.01621212066094384,0
+59,59,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.0157971073336708,0
+62,62,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.0544596853619702,0
+68,68,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.507567480841407,1
+74,74,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8452984327146091,1
+75,75,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7197166340968969,1
+91,91,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8631394363226479,1
+93,93,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9300289048533165,1
+112,112,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5418058262293025,1
+117,117,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7727205279717627,1
+119,119,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9681787412587411,1
+123,123,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.47923636643468565,0
+126,126,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7438361931383118,1
+130,130,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.2873162776035366,0
+141,141,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9727875576445186,1
+142,142,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9930666666666667,1
+145,145,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.5168675167969282,1
+150,150,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9992857142857143,1
+151,151,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9970119047619048,1
+154,154,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9693692266067265,1
+158,158,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.985702662907268,1
+174,174,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7354504074904885,1
+176,176,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7960198057933352,1
+177,177,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7906503361997477,1
+181,181,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.995939393939394,1
+182,182,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9361021267706735,1
+187,187,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9925714285714285,1
+190,190,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.04901857863595895,0
+193,193,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9469585269700188,1
+195,195,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.4598555796635578,0
+199,199,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9930666666666667,1
+200,200,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9887870573870573,1
+201,201,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5691559313371612,1
+206,206,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.7429472429834221,1
+212,212,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9227924559659341,1
+215,215,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8345081559361851,1
+226,226,3,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+231,231,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9314837608576739,1
+243,243,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.8971681086347603,1
+253,253,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8349665334725113,1
+254,254,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8659328892842908,1
+256,256,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.04901857863595895,0
+268,268,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9995579487179487,1
+271,271,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.4388597269715551,0
+272,272,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.4388597269715551,0
+279,279,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.04901857863595895,0
+287,287,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.04901857863595895,0
+290,290,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9981111111111111,1
+291,291,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9888253968253967,1
+293,293,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9784891888812941,1
+299,299,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9693692266067265,1
+303,303,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9987407407407407,1
+313,313,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.823938031891222,1
+317,317,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9462520532477618,1
+318,318,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.885692118863049,1
+319,319,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.813755752701655,1
+322,322,3,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+336,336,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.763512289043623,1
+337,337,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8122199716949715,1
+346,346,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8458486462098651,1
+349,349,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5691559313371612,1
+352,352,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9157578643578642,1
+355,355,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9580811997362663,1
+357,357,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.867994393558261,1
+360,360,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9004278511552456,1
+363,363,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8023904881429017,1
+365,365,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8442752584079977,1
+369,369,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9561385587636447,1
+374,374,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9403545312101039,1
+378,378,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8832456575277593,1
+384,384,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.048265328595628015,0
+387,387,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.3361153083094934,0
+388,388,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.1942962918420899,0
+390,390,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.2166043220466823,0
+395,395,3,RDKit-derived + PFAS-specific + environmental descriptors,0,0.6412240331696951,1
+408,408,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7856852866723917,1
+416,416,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8529219657249592,1
+417,417,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5460290128186549,1
+418,418,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6149033290292512,1
+421,421,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.27284965007913864,0
+427,427,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9445911293259246,1
+430,430,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5232277920014066,1
+431,431,3,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+440,440,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.4646146070698776,0
+450,450,3,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+462,462,3,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+466,466,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5232277920014066,1
+467,467,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5232277920014066,1
+469,469,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5232277920014066,1
+480,480,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9981111111111111,1
+481,481,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9160717772405736,1
+486,486,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9995579487179487,1
+490,490,3,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+500,500,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9987407407407407,1
+504,504,3,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9987407407407407,1
+2,2,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5560999656775973,1
+5,5,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7294942435641815,1
+14,14,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9410503960464358,1
+18,18,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.13036523749708845,0
+24,24,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8921429782623395,1
+25,25,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.630020363949776,1
+37,37,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9514490958740958,1
+39,39,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5822508818293909,1
+46,46,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.59801319539302,1
+48,48,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5970918167716414,1
+54,54,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8921458615217542,1
+55,55,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.013550771607497153,0
+61,61,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.05342689183740152,0
+64,64,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.2790375514301933,0
+66,66,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.2908935176861597,0
+70,70,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7006545121115555,1
+79,79,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7700199950599792,1
+83,83,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9863765873015873,1
+84,84,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7310028410235399,1
+98,98,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9663961718020541,1
+101,101,4,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+121,121,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6233034643536551,1
+127,127,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.689843516981366,1
+129,129,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.635681053435701,1
+132,132,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7205039333699086,1
+139,139,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8643295212456438,1
+147,147,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.845560385477562,1
+149,149,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8050059510231277,1
+164,164,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8543343183581731,1
+167,167,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9862333333333332,1
+179,179,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8352500754537747,1
+188,188,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9833999444967524,1
+191,191,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9142039304821306,1
+192,192,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6225196030262574,1
+194,194,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7415818869515721,1
+208,208,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8509756472856443,1
+209,209,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8990707063087467,1
+224,224,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.8966004031492513,1
+229,229,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.997,1
+242,242,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3288582965129716,0
+244,244,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6288663430271456,1
+246,246,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9568864575083663,1
+257,257,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8234560758905438,1
+259,259,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9512039531869795,1
+261,261,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6225196030262574,1
+274,274,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7987141175570572,1
+275,275,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7987141175570572,1
+276,276,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7987141175570572,1
+277,277,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.09117097155489096,0
+280,280,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.09117097155489096,0
+286,286,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.09117097155489096,0
+294,294,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3600532116659999,0
+298,298,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9932857142857143,1
+301,301,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.06770062732277297,0
+306,306,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3254398640315009,0
+307,307,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.800736967114913,1
+310,310,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9745851037851037,1
+312,312,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8929256821678244,1
+314,314,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8535697132979643,1
+324,324,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9922857142857143,1
+328,328,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.23566233497997696,0
+329,329,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9815956349206348,1
+331,331,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9409770153408449,1
+345,345,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.869195119269087,1
+350,350,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8257248762663262,1
+354,354,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9878637440990382,1
+356,356,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9869797409429404,1
+368,368,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9542062057377307,1
+373,373,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9413745558289786,1
+379,379,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9675879014020804,1
+380,380,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9458731568471184,1
+394,394,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.5903131978900675,1
+400,400,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9872460317460316,1
+402,402,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5903131978900675,1
+409,409,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.3109236257389272,0
+412,412,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.09140889457435541,0
+413,413,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.09140889457435541,0
+415,415,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7408894063520346,1
+419,419,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.834887278626429,1
+424,424,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9982222222222221,1
+426,426,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9821561836855954,1
+432,432,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9627159825237057,1
+433,433,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9852738241849683,1
+443,443,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9923639471639472,1
+446,446,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9923639471639472,1
+449,449,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9923639471639472,1
+452,452,4,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+454,454,4,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+456,456,4,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+459,459,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9982222222222221,1
+461,461,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9982222222222221,1
+474,474,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.0339326987878104,0
+475,475,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.0339326987878104,0
+479,479,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.939018782456982,1
+483,483,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9787619092289822,1
+485,485,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9290490618100278,1
+488,488,4,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+489,489,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9422578346066828,1
+491,491,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9290490618100278,1
+499,499,4,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9940277777777777,1
+507,507,4,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+510,510,4,RDKit-derived + PFAS-specific + environmental descriptors,0,0.09117097155489096,0
+0,0,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9260721058894112,1
+4,4,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7110316137682577,1
+11,11,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8856132823599993,1
+16,16,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.9890637506012506,1
+30,30,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.7626279964579368,1
+34,34,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.09108482336509391,0
+35,35,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.903272934750435,1
+40,40,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8856132823599993,1
+42,42,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8881466156933326,1
+45,45,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9583027625696745,1
+47,47,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6470161628948391,1
+60,60,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.034383112664446984,0
+67,67,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.4135565318368272,0
+71,71,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7548889770443309,1
+78,78,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9784901674490383,1
+87,87,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9216223988713759,1
+89,89,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8800472656073677,1
+90,90,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8075279031781122,1
+94,94,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9399520146520144,1
+96,96,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8998813428756521,1
+97,97,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.820816715800539,1
+104,104,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.978517324055362,1
+115,115,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7811011659588186,1
+118,118,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7741076404784509,1
+120,120,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7488458717099892,1
+128,128,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.15742355337437164,0
+134,134,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8401496719946717,1
+136,136,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9276118958818956,1
+146,146,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9180514708906506,1
+155,155,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9498391629612217,1
+159,159,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9784901674490383,1
+163,163,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9029263250335706,1
+166,166,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9988571428571429,1
+168,168,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9944738095238095,1
+170,170,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.2068281091662033,0
+171,171,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.2067636475957819,0
+172,172,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.2067636475957819,0
+178,178,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6991672896686224,1
+184,184,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9782552288148469,1
+189,189,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9996666666666666,1
+198,198,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9771480952380953,1
+204,204,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9858056384276199,1
+205,205,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7811011659588186,1
+218,218,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7289285285736007,1
+220,220,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9821134920634921,1
+222,222,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8985808145470381,1
+223,223,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9794306637806639,1
+225,225,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9933547619047619,1
+227,227,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9335010563203229,1
+236,236,5,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+252,252,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9374966968841684,1
+258,258,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.31982776246638034,0
+260,260,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9241762336749249,1
+263,263,5,RDKit-derived + PFAS-specific + environmental descriptors,1,1.0,1
+266,266,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9754026226461711,1
+267,267,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.34394499636977216,0
+270,270,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6872920984411061,1
+273,273,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.5791336057855385,1
+281,281,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.08115559278913631,0
+284,284,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.08115559278913631,0
+288,288,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.08115559278913631,0
+292,292,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9053616590859636,1
+300,300,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9820986450825162,1
+304,304,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.888820279297997,1
+305,305,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9493665502739844,1
+309,309,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8224943653236827,1
+311,311,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9100400839566528,1
+323,323,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9982727272727272,1
+326,326,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9982304841584728,1
+333,333,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.741270737286449,1
+344,344,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.845315349178113,1
+351,351,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6406995141187791,1
+358,358,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8822005373330375,1
+361,361,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7518368157060806,1
+364,364,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9376312719687719,1
+375,375,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9680766619840093,1
+377,377,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.941463852813853,1
+391,391,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.27083242954467596,0
+392,392,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9809246031746033,1
+406,406,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9464837606837607,1
+407,407,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6984179268615799,1
+410,410,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.04572082115960747,0
+414,414,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.8028212882882133,1
+420,420,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6575425363788324,1
+422,422,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.31982776246638034,0
+423,423,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9241762336749249,1
+425,425,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9230486332229375,1
+437,437,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.7289285285736007,1
+442,442,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.31982776246638034,0
+444,444,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9993333333333334,1
+448,448,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9993333333333334,1
+457,457,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9998333333333332,1
+460,460,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9998333333333332,1
+464,464,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6684533435140955,1
+468,468,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6684533435140955,1
+471,471,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.05318090899846967,0
+473,473,5,RDKit-derived + PFAS-specific + environmental descriptors,0,0.05318090899846967,0
+487,487,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.992705500381971,1
+495,495,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.6872920984411061,1
+497,497,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9930714285714286,1
+502,502,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9977714285714285,1
+508,508,5,RDKit-derived + PFAS-specific + environmental descriptors,1,0.9977714285714285,1

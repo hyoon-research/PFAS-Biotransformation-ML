@@ -1,0 +1,4 @@
+Variable,Non_missing_entries,Missing_entries,Percent_non_missing,Unique_values
+Compound_Name,513,0,100.0,153
+SMILES,513,0,100.0,147
+Reference_ID,513,0,100.0,70

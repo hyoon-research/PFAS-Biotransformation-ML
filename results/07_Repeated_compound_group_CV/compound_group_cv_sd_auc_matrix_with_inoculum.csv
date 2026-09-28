@@ -1,0 +1,4 @@
+Model,RDKit-derived molecular descriptors,RDKit-derived + PFAS-specific descriptors,RDKit-derived + PFAS-specific + environmental descriptors
+Logistic Regression,0.0257614209939941,0.0216111630181626,0.0224935300294599
+Random Forest,0.0327830421227329,0.0310017253393707,0.0307700433843435
+XGBoost,0.0281452893301079,0.0310471483827259,0.0330277134706369

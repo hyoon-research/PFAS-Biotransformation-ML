@@ -1,0 +1,6171 @@
+{
+  "scope": "Split reconstruction and source review; no model refitting or dataset changes. Canonical SMILES preserves stereochemistry and charge; no parent/salt/tautomer standardization. Counts are encoded structures, not independently verified identities.",
+  "versions": {
+    "sklearn": "1.9.1",
+    "rdkit": "2026.03.6"
+  },
+  "counts": {
+    "records": 513,
+    "yes": 431,
+    "no": 82,
+    "raw_smiles": 147,
+    "canonical_isomeric_smiles": 145,
+    "split_count": 250,
+    "saved_fold_scores": 2250,
+    "leaking_splits": 131,
+    "leaking_repeats": 48,
+    "leaking_structures": 2
+  },
+  "checks": {
+    "raw_group_overlap_zero": true,
+    "every_record_tested_once_per_repeat": true,
+    "split_calls_identical_across_feature_counts": true,
+    "both_classes_all_test_folds": true,
+    "both_classes_all_train_folds": true,
+    "saved_fold_counts_match_reconstruction": true,
+    "saved_seed_summaries_match_fold_scores": true,
+    "saved_overall_summaries_match_seed_means": true,
+    "nine_scores_per_split": true,
+    "saved_score_keys_unique": true
+  },
+  "test_fold_ranges": {
+    "Test_entries": {
+      "min": 99.0,
+      "max": 110.0
+    },
+    "Test_compounds": {
+      "min": 11.0,
+      "max": 41.0
+    },
+    "Test_yes": {
+      "min": 84.0,
+      "max": 91.0
+    },
+    "Test_no": {
+      "min": 14.0,
+      "max": 21.0
+    },
+    "Test_yes_fraction": {
+      "min": 0.8018867924528302,
+      "max": 0.8613861386138614
+    }
+  },
+  "seven_three_ftca": {
+    "records": 13,
+    "raw_smiles": 1,
+    "studies": {
+      "Reference_ID": 9
+    },
+    "all_records_together_every_repeat": true
+  },
+  "raw_smiles_variants": [
+    {
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "raw_smiles_count": 2,
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "excel_rows": [
+        217,
+        374,
+        375
+      ],
+      "records": [
+        {
+          "Compound_Name": "MeFBSAA",
+          "SMILES": "CN(CC(=O)O)S(=O)(=O)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F",
+          "Perfluoro_Carbon": 4,
+          "Reference_ID": "Lange_2018"
+        },
+        {
+          "Compound_Name": "N-MeFBSAA",
+          "SMILES": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+          "Perfluoro_Carbon": 4,
+          "Reference_ID": "Dong_2024"
+        },
+        {
+          "Compound_Name": "N-MeFPeSAA",
+          "SMILES": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+          "Perfluoro_Carbon": 5,
+          "Reference_ID": "Dong_2024"
+        }
+      ]
+    },
+    {
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "raw_smiles_count": 2,
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "excel_rows": [
+        123,
+        363
+      ],
+      "records": [
+        {
+          "Compound_Name": "PFOSNO",
+          "SMILES": "C[N+](C)(CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)[O-]",
+          "Perfluoro_Carbon": 8,
+          "Reference_ID": "Chen_2020"
+        },
+        {
+          "Compound_Name": "OAmPr-FOSA",
+          "SMILES": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+          "Perfluoro_Carbon": 8,
+          "Reference_ID": "Dong_2024"
+        }
+      ]
+    }
+  ],
+  "leakage_details": [
+    {
+      "Seed": 1,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 1,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 2,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 2,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 2,
+      "Fold": 2,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 2,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 3,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 3,
+      "Fold": 2,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 3,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 3,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 4,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 4,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 5,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 5,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 6,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 6,
+      "Fold": 4,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 6,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 6,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 7,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 7,
+      "Fold": 2,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 7,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 7,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 8,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 8,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 8,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 8,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 9,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 9,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 10,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 10,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 10,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 10,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 11,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 11,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 11,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 11,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 12,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 12,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 12,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 12,
+      "Fold": 4,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 13,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 13,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 14,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 14,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 14,
+      "Fold": 4,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 14,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 15,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 15,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 16,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 16,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 17,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 17,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 18,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 18,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 18,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 18,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 19,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 19,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 19,
+      "Fold": 4,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 19,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 20,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 20,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 20,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 20,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 21,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 21,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 21,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 21,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 22,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 22,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 22,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 22,
+      "Fold": 4,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 23,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 23,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 24,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 24,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 24,
+      "Fold": 2,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 24,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 25,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 25,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 26,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 26,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 26,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 26,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 27,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 27,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 27,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 27,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 28,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 28,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 28,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 28,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 29,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 29,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 29,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 29,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 32,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 32,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 33,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 33,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 34,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 34,
+      "Fold": 2,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 34,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 34,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 35,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 35,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 35,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 35,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 36,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 36,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 36,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 36,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 37,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 37,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 37,
+      "Fold": 4,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 37,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 38,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 38,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 38,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 38,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 39,
+      "Fold": 2,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 39,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 39,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 39,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 40,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 40,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 41,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 41,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 42,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 42,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 42,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 42,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 43,
+      "Fold": 2,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 43,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 43,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 43,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 44,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 44,
+      "Fold": 3,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 44,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 44,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 45,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 45,
+      "Fold": 2,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 45,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 45,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 46,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 46,
+      "Fold": 1,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 46,
+      "Fold": 2,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 46,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 47,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 47,
+      "Fold": 2,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 47,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 47,
+      "Fold": 4,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 48,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 48,
+      "Fold": 5,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 49,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    },
+    {
+      "Seed": 49,
+      "Fold": 5,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 50,
+      "Fold": 1,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        217
+      ],
+      "test_excel_rows": [
+        374,
+        375
+      ]
+    },
+    {
+      "Seed": 50,
+      "Fold": 3,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        363
+      ],
+      "test_excel_rows": [
+        123
+      ]
+    },
+    {
+      "Seed": 50,
+      "Fold": 4,
+      "canonical_smiles": "CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "MeFBSAA",
+        "N-MeFBSAA",
+        "N-MeFPeSAA"
+      ],
+      "train_excel_rows": [
+        374,
+        375
+      ],
+      "test_excel_rows": [
+        217
+      ]
+    },
+    {
+      "Seed": 50,
+      "Fold": 4,
+      "canonical_smiles": "C[N+](C)([O-])CCCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "names": [
+        "OAmPr-FOSA",
+        "PFOSNO"
+      ],
+      "train_excel_rows": [
+        123
+      ],
+      "test_excel_rows": [
+        363
+      ]
+    }
+  ],
+  "folds": [
+    {
+      "Seed": 1,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 1,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 120,
+      "Test_compounds": 27,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 1,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 1,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 1,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 2,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 2,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 121,
+      "Test_compounds": 26,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 2,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 2,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 106,
+      "Test_compounds": 41,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 2,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 3,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 123,
+      "Test_compounds": 24,
+      "Test_yes": 86,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8349514563106796,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 3,
+      "Fold": 2,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 110,
+      "Test_compounds": 37,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 3,
+      "Fold": 3,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 3,
+      "Fold": 4,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 106,
+      "Test_compounds": 41,
+      "Test_yes": 86,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.86,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 3,
+      "Fold": 5,
+      "Train_entries": 407,
+      "Test_entries": 106,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 21,
+      "Test_yes_fraction": 0.8018867924528302,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 4,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 4,
+      "Fold": 2,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 110,
+      "Test_compounds": 37,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 4,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 4,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8349514563106796,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 4,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 5,
+      "Fold": 1,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 5,
+      "Fold": 2,
+      "Train_entries": 405,
+      "Test_entries": 108,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 89,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8240740740740741,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 5,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 5,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 131,
+      "Test_compounds": 16,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 5,
+      "Fold": 5,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 6,
+      "Fold": 1,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 122,
+      "Test_compounds": 25,
+      "Test_yes": 86,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8269230769230769,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 6,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 6,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 6,
+      "Fold": 4,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 6,
+      "Fold": 5,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 109,
+      "Test_compounds": 38,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 7,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 7,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 121,
+      "Test_compounds": 26,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 7,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 7,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 131,
+      "Test_compounds": 16,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 7,
+      "Fold": 5,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 109,
+      "Test_compounds": 38,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 8,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 8,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 86,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8349514563106796,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 8,
+      "Fold": 3,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 8,
+      "Fold": 4,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 132,
+      "Test_compounds": 15,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 8,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 109,
+      "Test_compounds": 38,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 9,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 9,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 110,
+      "Test_compounds": 37,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 9,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 9,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 131,
+      "Test_compounds": 16,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 9,
+      "Fold": 5,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 86,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8349514563106796,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 10,
+      "Fold": 1,
+      "Train_entries": 407,
+      "Test_entries": 106,
+      "Train_compounds": 120,
+      "Test_compounds": 27,
+      "Test_yes": 88,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8301886792452831,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 10,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 10,
+      "Fold": 3,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 10,
+      "Fold": 4,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 10,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 110,
+      "Test_compounds": 37,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 11,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 11,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 11,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 11,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 11,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 12,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 12,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 121,
+      "Test_compounds": 26,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 12,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 12,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 106,
+      "Test_compounds": 41,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 12,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 13,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 13,
+      "Fold": 2,
+      "Train_entries": 407,
+      "Test_entries": 106,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 88,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8301886792452831,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 13,
+      "Fold": 3,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 13,
+      "Fold": 4,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 132,
+      "Test_compounds": 15,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 13,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 111,
+      "Test_compounds": 36,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 14,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 14,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 120,
+      "Test_compounds": 27,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 14,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 14,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 14,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 15,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 15,
+      "Fold": 2,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 135,
+      "Test_compounds": 12,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 15,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 15,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 106,
+      "Test_compounds": 41,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 15,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 121,
+      "Test_compounds": 26,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 16,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 16,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 16,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 16,
+      "Fold": 4,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 120,
+      "Test_compounds": 27,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 16,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 17,
+      "Fold": 1,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 122,
+      "Test_compounds": 25,
+      "Test_yes": 86,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8269230769230769,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 17,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 17,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 17,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 17,
+      "Fold": 5,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 111,
+      "Test_compounds": 36,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 18,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 18,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 110,
+      "Test_compounds": 37,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 18,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 18,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 131,
+      "Test_compounds": 16,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 18,
+      "Fold": 5,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 86,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8349514563106796,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 19,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 19,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 19,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 19,
+      "Fold": 4,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 106,
+      "Test_compounds": 41,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 19,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 120,
+      "Test_compounds": 27,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 20,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 20,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 20,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 20,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 20,
+      "Fold": 5,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 21,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 21,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 21,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 21,
+      "Fold": 4,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 21,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 109,
+      "Test_compounds": 38,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 22,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 22,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 22,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 22,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 22,
+      "Fold": 5,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 23,
+      "Fold": 1,
+      "Train_entries": 405,
+      "Test_entries": 108,
+      "Train_compounds": 118,
+      "Test_compounds": 29,
+      "Test_yes": 89,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8240740740740741,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 23,
+      "Fold": 2,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 111,
+      "Test_compounds": 36,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 23,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 23,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 131,
+      "Test_compounds": 16,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 23,
+      "Fold": 5,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 111,
+      "Test_compounds": 36,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 24,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 24,
+      "Fold": 2,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 87,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8285714285714286,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 24,
+      "Fold": 3,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 24,
+      "Fold": 4,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 132,
+      "Test_compounds": 15,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 24,
+      "Fold": 5,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 110,
+      "Test_compounds": 37,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 25,
+      "Fold": 1,
+      "Train_entries": 406,
+      "Test_entries": 107,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 89,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8317757009345794,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 25,
+      "Fold": 2,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 111,
+      "Test_compounds": 36,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 25,
+      "Fold": 3,
+      "Train_entries": 414,
+      "Test_entries": 99,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 85,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.8585858585858586,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 25,
+      "Fold": 4,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 86,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.86,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 25,
+      "Fold": 5,
+      "Train_entries": 407,
+      "Test_entries": 106,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 21,
+      "Test_yes_fraction": 0.8018867924528302,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 26,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 26,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 122,
+      "Test_compounds": 25,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 26,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 26,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 131,
+      "Test_compounds": 16,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 26,
+      "Fold": 5,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 27,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 27,
+      "Fold": 2,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 27,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 27,
+      "Fold": 4,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 27,
+      "Fold": 5,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 118,
+      "Test_compounds": 29,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 28,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 28,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 28,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 28,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 28,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 130,
+      "Test_compounds": 17,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 29,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 29,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 29,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 29,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 120,
+      "Test_compounds": 27,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 29,
+      "Fold": 5,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 109,
+      "Test_compounds": 38,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 30,
+      "Fold": 1,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 121,
+      "Test_compounds": 26,
+      "Test_yes": 87,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8285714285714286,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 30,
+      "Fold": 2,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 111,
+      "Test_compounds": 36,
+      "Test_yes": 87,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.8613861386138614,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 30,
+      "Fold": 3,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.86,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 30,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 106,
+      "Test_compounds": 41,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 30,
+      "Fold": 5,
+      "Train_entries": 407,
+      "Test_entries": 106,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 21,
+      "Test_yes_fraction": 0.8018867924528302,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 31,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 31,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 31,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 31,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 31,
+      "Fold": 5,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 120,
+      "Test_compounds": 27,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 32,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 32,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 32,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 32,
+      "Fold": 4,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 32,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 121,
+      "Test_compounds": 26,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 33,
+      "Fold": 1,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 121,
+      "Test_compounds": 26,
+      "Test_yes": 87,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8285714285714286,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 33,
+      "Fold": 2,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 135,
+      "Test_compounds": 12,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 33,
+      "Fold": 3,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 33,
+      "Fold": 4,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 86,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.86,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 33,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 110,
+      "Test_compounds": 37,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 34,
+      "Fold": 1,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 86,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.86,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 34,
+      "Fold": 2,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 135,
+      "Test_compounds": 12,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 34,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 34,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 34,
+      "Fold": 5,
+      "Train_entries": 407,
+      "Test_entries": 106,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 88,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8301886792452831,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 35,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 35,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 120,
+      "Test_compounds": 27,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 35,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 35,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 35,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 130,
+      "Test_compounds": 17,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 36,
+      "Fold": 1,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 87,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.8613861386138614,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 36,
+      "Fold": 2,
+      "Train_entries": 407,
+      "Test_entries": 106,
+      "Train_compounds": 132,
+      "Test_compounds": 15,
+      "Test_yes": 85,
+      "Test_no": 21,
+      "Test_yes_fraction": 0.8018867924528302,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 36,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 36,
+      "Fold": 4,
+      "Train_entries": 414,
+      "Test_entries": 99,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 85,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.8585858585858586,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 36,
+      "Fold": 5,
+      "Train_entries": 407,
+      "Test_entries": 106,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 88,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8301886792452831,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 37,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 37,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 118,
+      "Test_compounds": 29,
+      "Test_yes": 87,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8365384615384616,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 37,
+      "Fold": 3,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 118,
+      "Test_compounds": 29,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 37,
+      "Fold": 4,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 37,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 130,
+      "Test_compounds": 17,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 38,
+      "Fold": 1,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 38,
+      "Fold": 2,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 110,
+      "Test_compounds": 37,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 38,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 38,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 131,
+      "Test_compounds": 16,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 38,
+      "Fold": 5,
+      "Train_entries": 406,
+      "Test_entries": 107,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 88,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.822429906542056,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 39,
+      "Fold": 1,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 39,
+      "Fold": 2,
+      "Train_entries": 404,
+      "Test_entries": 109,
+      "Train_compounds": 111,
+      "Test_compounds": 36,
+      "Test_yes": 90,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8256880733944955,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 39,
+      "Fold": 3,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 86,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.86,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 39,
+      "Fold": 4,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 135,
+      "Test_compounds": 12,
+      "Test_yes": 84,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8076923076923077,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 39,
+      "Fold": 5,
+      "Train_entries": 414,
+      "Test_entries": 99,
+      "Train_compounds": 111,
+      "Test_compounds": 36,
+      "Test_yes": 85,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.8585858585858586,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 40,
+      "Fold": 1,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 40,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 120,
+      "Test_compounds": 27,
+      "Test_yes": 86,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8349514563106796,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 40,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 40,
+      "Fold": 4,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 106,
+      "Test_compounds": 41,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 40,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 41,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 124,
+      "Test_compounds": 23,
+      "Test_yes": 86,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8349514563106796,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 41,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 110,
+      "Test_compounds": 37,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 41,
+      "Fold": 3,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 41,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 131,
+      "Test_compounds": 16,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 41,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 109,
+      "Test_compounds": 38,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 42,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 42,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 119,
+      "Test_compounds": 28,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 42,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 42,
+      "Fold": 4,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 42,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 109,
+      "Test_compounds": 38,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 43,
+      "Fold": 1,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 43,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 85,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8252427184466019,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 43,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 43,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 109,
+      "Test_compounds": 38,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 43,
+      "Fold": 5,
+      "Train_entries": 405,
+      "Test_entries": 108,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 89,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8240740740740741,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 44,
+      "Fold": 1,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 44,
+      "Fold": 2,
+      "Train_entries": 405,
+      "Test_entries": 108,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 90,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8333333333333334,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 44,
+      "Fold": 3,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 44,
+      "Fold": 4,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 133,
+      "Test_compounds": 14,
+      "Test_yes": 84,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8155339805825242,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 44,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 111,
+      "Test_compounds": 36,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 45,
+      "Fold": 1,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 86,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.86,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 45,
+      "Fold": 2,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 45,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 45,
+      "Fold": 4,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 45,
+      "Fold": 5,
+      "Train_entries": 407,
+      "Test_entries": 106,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 88,
+      "Test_no": 18,
+      "Test_yes_fraction": 0.8301886792452831,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 46,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 123,
+      "Test_compounds": 24,
+      "Test_yes": 86,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8349514563106796,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 46,
+      "Fold": 2,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 109,
+      "Test_compounds": 38,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 46,
+      "Fold": 3,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 46,
+      "Fold": 4,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 46,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 107,
+      "Test_compounds": 40,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 47,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 47,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 47,
+      "Fold": 3,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 114,
+      "Test_compounds": 33,
+      "Test_yes": 86,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8431372549019608,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 47,
+      "Fold": 4,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 132,
+      "Test_compounds": 15,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 47,
+      "Fold": 5,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 121,
+      "Test_compounds": 26,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 48,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 48,
+      "Fold": 2,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 121,
+      "Test_compounds": 26,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 48,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 48,
+      "Fold": 4,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 106,
+      "Test_compounds": 41,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 48,
+      "Fold": 5,
+      "Train_entries": 408,
+      "Test_entries": 105,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8095238095238095,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 49,
+      "Fold": 1,
+      "Train_entries": 414,
+      "Test_entries": 99,
+      "Train_compounds": 115,
+      "Test_compounds": 32,
+      "Test_yes": 85,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.8585858585858586,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 49,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 136,
+      "Test_compounds": 11,
+      "Test_yes": 84,
+      "Test_no": 20,
+      "Test_yes_fraction": 0.8076923076923077,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 49,
+      "Fold": 3,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 86,
+      "Test_no": 14,
+      "Test_yes_fraction": 0.86,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 49,
+      "Fold": 4,
+      "Train_entries": 413,
+      "Test_entries": 100,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 85,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.85,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 49,
+      "Fold": 5,
+      "Train_entries": 403,
+      "Test_entries": 110,
+      "Train_compounds": 112,
+      "Test_compounds": 35,
+      "Test_yes": 91,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8272727272727273,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 50,
+      "Fold": 1,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 113,
+      "Test_compounds": 34,
+      "Test_yes": 87,
+      "Test_no": 16,
+      "Test_yes_fraction": 0.8446601941747572,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 50,
+      "Fold": 2,
+      "Train_entries": 409,
+      "Test_entries": 104,
+      "Train_compounds": 134,
+      "Test_compounds": 13,
+      "Test_yes": 85,
+      "Test_no": 19,
+      "Test_yes_fraction": 0.8173076923076923,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    },
+    {
+      "Seed": 50,
+      "Fold": 3,
+      "Train_entries": 412,
+      "Test_entries": 101,
+      "Train_compounds": 116,
+      "Test_compounds": 31,
+      "Test_yes": 86,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8514851485148515,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 1
+    },
+    {
+      "Seed": 50,
+      "Fold": 4,
+      "Train_entries": 411,
+      "Test_entries": 102,
+      "Train_compounds": 108,
+      "Test_compounds": 39,
+      "Test_yes": 87,
+      "Test_no": 15,
+      "Test_yes_fraction": 0.8529411764705882,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 2
+    },
+    {
+      "Seed": 50,
+      "Fold": 5,
+      "Train_entries": 410,
+      "Test_entries": 103,
+      "Train_compounds": 117,
+      "Test_compounds": 30,
+      "Test_yes": 86,
+      "Test_no": 17,
+      "Test_yes_fraction": 0.8349514563106796,
+      "Train_classes": 2,
+      "Raw_group_overlap": 0,
+      "Canonical_group_overlap": 0
+    }
+  ]
+}

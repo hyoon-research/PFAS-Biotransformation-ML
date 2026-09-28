@@ -1,0 +1,43 @@
+Variable,Category,Entries,Percent_of_entries
+PFAS_Subclass,Ft carboxylate,140,27.3
+PFAS_Subclass,Ft alcohol,87,17.0
+PFAS_Subclass,Sulfonamidoamine precursor,57,11.1
+PFAS_Subclass,Ft specialty precursor,54,10.5
+PFAS_Subclass,Ft sulfonate,48,9.4
+PFAS_Subclass,Sulfonamidoacetate precursor,39,7.6
+PFAS_Subclass,Sulfonamide precursor,28,5.5
+PFAS_Subclass,Ether PFAS,18,3.5
+PFAS_Subclass,Sulfonamidoethanol precursor,14,2.7
+PFAS_Subclass,PAP precursor,11,2.1
+PFAS_Subclass,Amidoamine/Amidoammonium,9,1.8
+PFAS_Subclass,Cl-PFAS,5,1.0
+PFAS_Subclass,Other,3,0.6
+Charge_Category,Anionic,278,54.2
+Charge_Category,Neutral,141,27.5
+Charge_Category,Zwitterionic/cationic,94,18.3
+Ionizable,Yes,404,78.8
+Ionizable,No,109,21.2
+Matrix_Type,Soil/sediment,246,48.0
+Matrix_Type,No added solids,167,32.6
+Matrix_Type,Activated sludge,100,19.5
+Inoculum_Type,Soil/sediment microbiome,290,56.5
+Inoculum_Type,Activated sludge microbiome,129,25.1
+Inoculum_Type,Pure culture,86,16.8
+Inoculum_Type,Mixed Culture,8,1.6
+Redox_Broad,Aerobic,430,83.8
+Redox_Broad,Anaerobic,83,16.2
+Redox_Detail,Aerobic,430,83.8
+Redox_Detail,Methanogenic,24,4.7
+Redox_Detail,Sulfate-reducing,18,3.5
+Redox_Detail,Anaerobic unspecified,17,3.3
+Redox_Detail,Nitrate-reducing,14,2.7
+Redox_Detail,Iron-reducing,10,1.9
+Solid_Category,Solid-slurry,237,46.2
+Solid_Category,Low-solid,204,39.8
+Solid_Category,Moist-solid,72,14.0
+Exposure_Mode,Liquid-spiked,479,93.4
+Exposure_Mode,Presorbed,34,6.6
+PFAS_Origin,Parent,323,63.0
+PFAS_Origin,Intermediate,190,37.0
+Biotransformed,Yes,431,84.0
+Biotransformed,No,82,16.0

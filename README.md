@@ -1,5 +1,7 @@
 # PFAS Biotransformation Machine Learning
 
+For local use, follow [LOCAL_SETUP.md](LOCAL_SETUP.md) to create the Python environment, then double-click `Start_Jupyter.command` on macOS to open JupyterLab. See [RUN_RESULTS.md](RUN_RESULTS.md) for verified execution results and [the compound-group CV review](reviews/compound_group_cv_review.md) for known analysis limitations. The unmodified Colab notebooks are in `original-notebooks/`.
+
 This repository contains the curated PFAS biotransformation database and machine-learning workflow associated with the manuscript:
 
 **A Curated Literature-Derived Database and Machine Learning Framework for Predicting Condition-Dependent PFAS Biotransformation**
@@ -19,11 +21,16 @@ PFAS-Biotransformation-ML/
 ├── LICENSE
 ├── DATA_LICENSE.md
 ├── requirements.txt
+├── requirements-local.txt
+├── requirements-lock.txt
 ├── environment.yml
 ├── .gitignore
+├── LOCAL_SETUP.md
+├── RUN_RESULTS.md
+├── Start_Jupyter.command
 │
 ├── data/
-│   └── PFAS_Biotransformation_Database.xlsx
+│   └── PFAS_biotransformation_entry_level_template_V3.xlsx
 │
 ├── notebooks/
 │   ├── 01_Dataset_distribution.ipynb
@@ -32,12 +39,12 @@ PFAS-Biotransformation-ML/
 │   ├── 04_SHAP_analysis.ipynb
 │   ├── 05_Observation_vs_prediction.ipynb
 │   ├── 06_Environmental_scenario_prediction.ipynb
-│   └── 07_Repeated_compound-group-CV.ipynb
+│   └── 07_Repeated_compound_group_CV.ipynb
 │
-└──  figures/
-    ├── Figure1.pdf
-    ├── Figure2.pdf
-    ├── Figure3.pdf
-    ├── Figure4.pdf
-    ├── Figure5.pdf
-    └── Figure6.pdf
+├── original-notebooks/   # Unmodified Colab notebooks
+├── executed/            # Executed local notebooks and HTML exports
+├── results/             # Figures, tables, and execution summaries
+├── reviews/             # Compound-group CV audit and findings
+├── scripts/             # Local adaptation, execution, and verification
+└── figures/             # Existing figure directory
+```
