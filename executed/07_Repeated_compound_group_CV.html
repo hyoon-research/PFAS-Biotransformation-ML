@@ -9364,6 +9364,12 @@ Starting repeat 1/50
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Review-comment:-multicollinearity-and-regularization">Review comment: multicollinearity and regularization<a class="anchor-link" href="#Review-comment:-multicollinearity-and-regularization">¶</a></h3><p>Related discussion: <a href="https://github.com/supremehyun12345/PFAS-Biotransformation-ML/pull/1">PR #1</a></p>
 <p>Could we also check for multicollinearity among the predictors (e.g., correlation/VIF) and evaluate whether regularization actually improves predictive performance or stability? It may be useful to compare Ridge (L2), Lasso (L1), and Elastic Net logistic regression, tuning the regularization strength (and <code>l1_ratio</code> for Elastic Net) with cross-validation using a grid/random search or Bayesian optimization. We can then compare the models using the same validation splits and select the approach based on held-out performance and variability across folds.</p>
+<p>It may be useful to evaluate whether hyperparameter tuning changes predictive performance or stability across validation splits. A focused search could include:</p>
+<ul>
+<li><strong>Random Forest:</strong> <code>max_depth</code>, <code>min_samples_leaf</code>, <code>max_features</code>, and <code>n_estimators</code>.</li>
+<li><strong>XGBoost:</strong> <code>max_depth</code>, <code>learning_rate</code>, <code>n_estimators</code>, <code>min_child_weight</code>, <code>subsample</code>, <code>colsample_bytree</code>, <code>reg_alpha</code> (L1 regularization), and <code>reg_lambda</code> (L2 regularization).</li>
+</ul>
+<p>We could use <strong>random search or Bayesian optimization</strong> with compound-group cross-validation within the training data. The tuned and current models could then be compared on the same held-out evaluation splits. This would help assess whether the results are sensitive to the chosen hyperparameters and whether tuning improves performance or stability.</p>
 </div>
 </div>
 </div>
