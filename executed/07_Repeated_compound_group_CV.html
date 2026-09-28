@@ -9355,6 +9355,18 @@ Starting repeat 1/50
 </div>
 </div>
 </div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="Review-comment:-multicollinearity-and-regularization">Review comment: multicollinearity and regularization<a class="anchor-link" href="#Review-comment:-multicollinearity-and-regularization">¶</a></h3><p>Related discussion: <a href="https://github.com/supremehyun12345/PFAS-Biotransformation-ML/pull/1">PR #1</a></p>
+<p>Could we also check for multicollinearity among the predictors (e.g., correlation/VIF) and evaluate whether regularization actually improves predictive performance or stability? It may be useful to compare Ridge (L2), Lasso (L1), and Elastic Net logistic regression, tuning the regularization strength (and <code>l1_ratio</code> for Elastic Net) with cross-validation using a grid/random search or Bayesian optimization. We can then compare the models using the same validation splits and select the approach based on held-out performance and variability across folds.</p>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
