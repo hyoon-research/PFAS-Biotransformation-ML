@@ -31,13 +31,11 @@ PFAS-Biotransformation-ML/
 │   ├── 03_Model_performance_with_different_descriptors.ipynb
 │   ├── 04_SHAP_analysis.ipynb
 │   ├── 05_Observation_vs_prediction.ipynb
-│   ├── 06_Environmental_scenario_prediction.ipynb
-│   └── 07_Repeated_compound-group-CV.ipynb
+│   └── 06_Repeated_compound-group-CV.ipynb
 │
 └──  figures/
     ├── Figure1.pdf
     ├── Figure2.pdf
     ├── Figure3.pdf
     ├── Figure4.pdf
-    ├── Figure5.pdf
-    └── Figure6.pdf
+    └── Figure5.pdf
